@@ -12,39 +12,57 @@ I build data pipelines, forecasting models and causal analyses that turn messy d
 
 ## Highlights
 
-- **LSE MPA in Data Science for Public Policy**, Overall Distinction in first year, David and Duncan Clark Scholar
 - **3 years as a Senior Analyst** at Power Technology Research, building forecasting frameworks and Power BI dashboards for Fortune 500 clients
-- **Published research:** RCT on gender discrimination in online marketplaces, *Journal of Development Economics*
-- **Current work:** randomised controlled trial on EdTech and student learning with the Asian Development Bank
+- **David and Duncan Clark Scholar** at LSE: full tuition award, given to 2 residents from Asia
+- **Current work:** co-authoring a randomised controlled trial on EdTech and student learning with Dr Christine Ho at the Asian Development Bank
 
-## Experience
+## Research experience
+
+**Research Associate · Asian Development Bank** · Jul 2026 – Present · London  
+*Impact of EdTech on student learning*  
+I’m co-authoring a nationwide randomised controlled trial in Bangladesh with Dr Christine Ho on how EdTech affects student learning. I built the data pipeline that cleans and merges files with more than 1,700 variables through a logged 20-step process, and I run the causal analysis in Stata, from balance checks to intent-to-treat estimates with ANCOVA.
+
+**Graduate Research Assistant · London School of Economics** · Feb 2026 – May 2026 · London  
+*Impact of women’s weekly hours on the hourly wage*  
+Working with Prof. Almudena Sevilla, I studied how jobs that reward long hours shape labour market inequality, using US CPS data and replicating the analysis for South Korea. I classified occupations with PCA, k-means, Gaussian mixture models and latent class analysis to build wage–hour profiles, and the preliminary results supported a grant application for a global inequality atlas.
+
+**Research Assistant · Lahore University of Management Sciences** · Oct 2022 – Nov 2023 · Lahore  
+*Gender discrimination in online marketplaces – [published in the Journal of Development Economics](https://www.sciencedirect.com/science/article/abs/pii/S0304387825000914)*  
+I contributed to Dr Sher Afghan Asad’s field experiment testing whether sellers treat female and male buyers differently online. I turned 33,000+ multilingual Facebook messages from raw JSON into a clean dataset, used text analysis and econometrics to show sellers were significantly more talkative with women, and analysed the RCT data on price differences.
+
+## Professional experience
+
+**Senior Analyst · Power Technology Research** · Jun 2022 – Aug 2025 · Lahore  
+For three years I built the forecasting and analytics behind the firm’s electric vehicle market research for Fortune 500 clients. I designed more than ten two-stage forecasting frameworks that improved accuracy by 15%, built Power BI dashboards covering over a million data points, and led a new AI vertical whose research automation tool cut secondary research time by half.
+
+**Research Associate (Consultant) · USAID Investment Promotion Activity** · Dec 2023 – Jun 2024 · Pakistan  
+I worked on two trade policy projects to grow Pakistan’s exports to the US. I used product-level trade data to identify the surgical instruments with the most export potential and wrote a data-backed policy brief, then produced a first-of-its-kind stepwise export guide, reviewed with the Pakistan Business Council, TDAP and SMEDA.
+
+## Leadership
 
 | Role | Organisation | Dates |
 |---|---|---|
-| Research Associate | Asian Development Bank | Jul 2026 – Present |
-| Graduate Research Assistant | London School of Economics | Feb 2026 – May 2026 |
-| Senior Analyst | Power Technology Research | Jun 2022 – Aug 2025 |
-| Research Associate (Consultant) | USAID Investment Promotion Activity | Dec 2023 – Jun 2024 |
-| Research Assistant | Lahore University of Management Sciences | Oct 2022 – Nov 2023 |
-
-**Selected achievements**
-
-- Designed 10+ two-stage forecasting frameworks for electric vehicle demand (country readiness scoring, then logistic diffusion and Gompertz models), improving forecast accuracy by 15%.
-- Led the Matos AI vertical, building a research automation tool with the SERP and OpenAI APIs that cut secondary research time by 50%.
-- Built a logged 20-step pipeline to clean and merge RCT data with 1,700+ variables, and estimated intent-to-treat effects with ANCOVA in Stata.
-- Classified occupations with PCA, k-means, Gaussian mixture models and latent class analysis to build wage–hour profiles from US CPS data.
-- Converted 33,000+ multilingual buyer–seller messages from raw JSON into a clean dataset for text and econometric analysis.
+| Postgraduate Student Ambassador | London School of Economics | Oct 2025 – Present |
+| Founder | [PeerPathway](https://peerpathway.org) – mentoring for graduate school applicants; 20+ mentors from Harvard, Cambridge, Oxford and LSE; six successful placements | Oct 2025 – Aug 2026 |
+| Teaching Assistant (Calculus 1, Econometrics) | Lahore University of Management Sciences | Aug 2021 – May 2022 |
+| Lead Organiser | FiLUMS, Pakistan’s biggest online film festival | 2020 |
 
 ## Projects
+
+**Live**
+
+| Project | What it does | Tools |
+|---|---|---|
+| **[Data visualisation portfolio](portfolio/)** | Interactive charts on inflation, health, employment, emissions and wealth inequality | Vega-Lite, JavaScript |
+| **Machine learning and the gender pay gap** *(yet to come)* | Learns which job characteristics make work "greedy" from O*NET, and tests them against UK pay gap data | Python, machine learning, Vega-Lite |
+
+**Other**
 
 | Project | What it does | Tools |
 |---|---|---|
 | **Education and skills policy using unconventional data** (OECD) | Assesses the LinkedIn Economic Graph, Anthropic Economic Index and Adzuna API, and builds a pipeline mapping skills in demand to skills supplied | Python, APIs, web scraping |
 | **IS-8 sector strategy for Bath and Bristol** | Two-stage random forest on 57 variables to find the 10 most important growth drivers by sector, followed by OLS | Python, random forest, OLS |
-| **[Data visualisation portfolio](portfolio/)** | Interactive charts on inflation, health, employment, emissions and wealth inequality | Vega-Lite, JavaScript |
-| **[Machine learning and the gender pay gap](PP%20434%20Project/)** | Learns which job characteristics make work "greedy" from O*NET, and tests them against UK pay gap data | Python, machine learning, Vega-Lite |
 | **Algorithmic trading strategy** | Signal generation with technical indicators and risk controls; 82% signal accuracy in backtesting | SQL, Python |
-| **[Bitcoin and altcoin market analysis](https://colab.research.google.com/drive/1wHJmFE8xXKCZ_WIe4sbYpYEaRca0p3UD?usp=sharing)** | Real-time CoinMarketCap data in PostgreSQL; regression showing 85% correlation between Bitcoin and altcoins | PostgreSQL, Python |
 
 ## Skills
 
@@ -59,12 +77,7 @@ I build data pipelines, forecasting models and causal analyses that turn messy d
 Overall Distinction in first year · David and Duncan Clark Scholar (full tuition, awarded to 2 residents from Asia)
 
 **Lahore University of Management Sciences** · BS, Mathematics and Economics (Computer Science) · Sep 2018 – May 2022  
-National Outreach Program Scholar (120% scholarship for four years) · Teaching assistant for Econometrics
-
-## Leadership
-
-- **Founder, PeerPathway** (Oct 2025 – Aug 2026): mentoring platform for graduate school applicants from lower-middle-class backgrounds, with 20+ mentors from Harvard, Cambridge, Oxford and LSE and six successful placements.
-- **Postgraduate Student Ambassador, LSE** (Oct 2025 – Present)
+National Outreach Program Scholar (120% scholarship for four years)
 
 ---
 
