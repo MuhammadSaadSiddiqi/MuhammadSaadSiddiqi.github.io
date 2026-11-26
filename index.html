@@ -1,770 +1,471 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Muhammad Saad Siddique - Data Scientist, Public Policy Analyst, and Social Entrepreneur">
-    <title>Muhammad Saad Siddique | Portfolio</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
-            line-height: 1.6;
-            color: #e2e8f0;
-            background: #0f172a;
-        }
-
-        /* Navigation */
-        nav {
-            position: fixed;
-            top: 0;
-            width: 100%;
-            background: rgba(15, 23, 42, 0.95);
-            backdrop-filter: blur(10px);
-            padding: 1.2rem 0;
-            box-shadow: 0 1px 3px rgba(0,0,0,0.3);
-            z-index: 1000;
-            border-bottom: 1px solid #1e293b;
-        }
-
-        nav .container {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 0 2rem;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo {
-            font-size: 1.5rem;
-            font-weight: 700;
-            color: #64ffda;
-        }
-
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 2.5rem;
-        }
-
-        nav a {
-            text-decoration: none;
-            color: #94a3b8;
-            font-weight: 500;
-            font-size: 0.95rem;
-            transition: color 0.3s;
-        }
-
-        nav a:hover {
-            color: #64ffda;
-        }
-
-        /* Hero Section */
-        .hero {
-            min-height: 100vh;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            padding: 8rem 2rem 4rem;
-            max-width: 1200px;
-            margin: 0 auto;
-        }
-
-        .hero-content {
-            max-width: 800px;
-        }
-
-        .hero-content h1 {
-            font-size: 3.5rem;
-            margin-bottom: 1rem;
-            font-weight: 700;
-            color: #e2e8f0;
-            line-height: 1.2;
-        }
-
-        .hero-content h1 .highlight {
-            color: #64ffda;
-        }
-
-        .hero-content .subtitle {
-            font-size: 1.5rem;
-            margin-bottom: 2rem;
-            color: #94a3b8;
-            font-weight: 400;
-        }
-
-        .social-links {
-            display: flex;
-            gap: 1.5rem;
-            margin-top: 2rem;
-        }
-
-        .social-links a {
-            color: #94a3b8;
-            font-size: 1.5rem;
-            transition: all 0.3s;
-        }
-
-        .social-links a:hover {
-            color: #64ffda;
-            transform: translateY(-3px);
-        }
-
-        .cta-button {
-            display: inline-block;
-            margin-top: 2rem;
-            padding: 1rem 2rem;
-            background: transparent;
-            color: #64ffda;
-            text-decoration: none;
-            border-radius: 6px;
-            font-weight: 500;
-            transition: all 0.3s;
-            border: 2px solid #64ffda;
-        }
-
-        .cta-button:hover {
-            background: rgba(100, 255, 218, 0.1);
-            transform: translateY(-2px);
-        }
-
-        /* Section Styles */
-        section {
-            max-width: 1200px;
-            margin: 0 auto;
-            padding: 5rem 2rem;
-        }
-
-        h2 {
-            font-size: 2.5rem;
-            margin-bottom: 3rem;
-            color: #e2e8f0;
-            font-weight: 700;
-        }
-
-        h2::before {
-            content: '';
-            display: inline-block;
-            width: 50px;
-            height: 2px;
-            background: #64ffda;
-            margin-right: 1rem;
-            vertical-align: middle;
-        }
-
-        /* About Section */
-        #about {
-            background: #1e293b;
-        }
-
-        .about-content {
-            display: grid;
-            grid-template-columns: 1fr 2fr;
-            gap: 3rem;
-            align-items: start;
-        }
-
-        .about-image {
-            width: 100%;
-            aspect-ratio: 1;
-            background: linear-gradient(135deg, #64ffda 0%, #0ea5e9 100%);
-            border-radius: 12px;
-            overflow: hidden;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-        }
-
-        .about-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
-
-        .about-text p {
-            margin-bottom: 1.2rem;
-            font-size: 1.05rem;
-            line-height: 1.8;
-            color: #94a3b8;
-        }
-
-        .about-text strong {
-            color: #64ffda;
-        }
-
-        /* Experience Section */
-        .experience-container {
-            display: grid;
-            grid-template-columns: 280px 1fr;
-            gap: 3rem;
-        }
-
-        .experience-tabs {
-            display: flex;
-            flex-direction: column;
-            gap: 0;
-            border-left: 2px solid #334155;
-        }
-
-        .experience-tab {
-            padding: 1rem 1.5rem;
-            background: none;
-            border: none;
-            text-align: left;
-            cursor: pointer;
-            font-size: 0.95rem;
-            color: #94a3b8;
-            transition: all 0.3s;
-            border-left: 2px solid transparent;
-            margin-left: -2px;
-            font-family: inherit;
-        }
-
-        .experience-tab:hover {
-            background: #1e293b;
-            color: #e2e8f0;
-        }
-
-        .experience-tab.active {
-            color: #64ffda;
-            background: #1e293b;
-            border-left-color: #64ffda;
-        }
-
-        .experience-content {
-            min-height: 300px;
-        }
-
-        .experience-panel {
-            display: none;
-            animation: fadeIn 0.5s;
-        }
-
-        .experience-panel.active {
-            display: block;
-        }
-
-        @keyframes fadeIn {
-            from { opacity: 0; transform: translateY(10px); }
-            to { opacity: 1; transform: translateY(0); }
-        }
-
-        .experience-header h3 {
-            font-size: 1.5rem;
-            color: #e2e8f0;
-            margin-bottom: 0.3rem;
-        }
-
-        .experience-header .company {
-            color: #64ffda;
-            text-decoration: none;
-            transition: color 0.3s;
-        }
-
-        .experience-header .company:hover {
-            color: #0ea5e9;
-        }
-
-        .experience-header .date {
-            color: #64748b;
-            font-size: 0.9rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .experience-list {
-            list-style: none;
-            margin-top: 1.5rem;
-        }
-
-        .experience-list li {
-            padding-left: 1.5rem;
-            position: relative;
-            margin-bottom: 1rem;
-            color: #94a3b8;
-            line-height: 1.7;
-        }
-
-        .experience-list li::before {
-            content: '▹';
-            position: absolute;
-            left: 0;
-            color: #64ffda;
-            font-weight: bold;
-        }
-
-        /* Projects Section */
-        #projects {
-            background: #1e293b;
-        }
-
-        .projects-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-            gap: 2rem;
-        }
-
-        .project-card {
-            background: #0f172a;
-            border-radius: 8px;
-            overflow: hidden;
-            transition: all 0.3s;
-            border: 1px solid #334155;
-            cursor: pointer;
-        }
-
-        .project-card:hover {
-            transform: translateY(-5px);
-            border-color: #64ffda;
-            box-shadow: 0 10px 30px rgba(100, 255, 218, 0.1);
-        }
-
-        .project-card a {
-            text-decoration: none;
-            color: inherit;
-            display: block;
-        }
-
-        .project-image {
-            width: 100%;
-            height: 200px;
-            background: linear-gradient(135deg, #334155 0%, #1e293b 100%);
-            border-bottom: 2px solid #64ffda;
-        }
-
-        .project-content {
-            padding: 2rem;
-        }
-
-        .project-title {
-            font-size: 1.3rem;
-            color: #e2e8f0;
-            margin-bottom: 1rem;
-            font-weight: 600;
-        }
-
-        .project-description {
-            color: #94a3b8;
-            margin-bottom: 1.5rem;
-            line-height: 1.7;
-        }
-
-        .project-tags {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.5rem;
-        }
-
-        .tag {
-            background: transparent;
-            padding: 0.3rem 0.8rem;
-            border-radius: 4px;
-            font-size: 0.85rem;
-            color: #64ffda;
-            font-weight: 500;
-            border: 1px solid #64ffda;
-        }
-
-        /* Skills Section */
-        .skills-grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 2rem;
-        }
-
-        .skill-category h3 {
-            color: #e2e8f0;
-            margin-bottom: 1.2rem;
-            font-size: 1.2rem;
-            font-weight: 600;
-        }
-
-        .skill-list {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 0.8rem;
-        }
-
-        .skill-item {
-            background: #1e293b;
-            padding: 0.5rem 1rem;
-            border-radius: 6px;
-            font-size: 0.9rem;
-            color: #94a3b8;
-            border: 1px solid #334155;
-            transition: all 0.3s;
-        }
-
-        .skill-item:hover {
-            color: #64ffda;
-            border-color: #64ffda;
-        }
-
-        /* Contact Section */
-        #contact {
-            background: #1e293b;
-            text-align: center;
-        }
-
-        .contact-content p {
-            font-size: 1.2rem;
-            margin-bottom: 2rem;
-            color: #94a3b8;
-            max-width: 600px;
-            margin-left: auto;
-            margin-right: auto;
-        }
-
-        .contact-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .contact-btn {
-            padding: 1rem 2rem;
-            background: transparent;
-            color: #64ffda;
-            text-decoration: none;
-            border-radius: 6px;
-            transition: all 0.3s;
-            font-weight: 500;
-            border: 2px solid #64ffda;
-        }
-
-        .contact-btn:hover {
-            background: rgba(100, 255, 218, 0.1);
-            transform: translateY(-2px);
-        }
-
-        /* Footer */
-        footer {
-            background: #020617;
-            color: #64748b;
-            text-align: center;
-            padding: 2rem;
-            border-top: 1px solid #1e293b;
-        }
-
-        /* Responsive */
-        @media (max-width: 968px) {
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
-            .about-content {
-                grid-template-columns: 1fr;
-            }
-
-            .experience-container {
-                grid-template-columns: 1fr;
-            }
-
-            .experience-tabs {
-                flex-direction: row;
-                border-left: none;
-                border-bottom: 2px solid #334155;
-                overflow-x: auto;
-            }
-
-            .experience-tab {
-                border-left: none;
-                border-bottom: 2px solid transparent;
-                margin-left: 0;
-                margin-bottom: -2px;
-                white-space: nowrap;
-            }
-
-            .experience-tab.active {
-                border-left: none;
-                border-bottom-color: #64ffda;
-            }
-
-            nav ul {
-                gap: 1.5rem;
-            }
-
-            h2 {
-                font-size: 2rem;
-            }
-        }
-
-        html {
-            scroll-behavior: smooth;
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Saad Siddique – data scientist working on labour markets, education and development policy. MPA in Data Science for Public Policy, LSE.">
+  <title>Saad Siddique | Data Scientist</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:opsz,wght@8..60,600;8..60,700&display=swap" rel="stylesheet">
+  <style>
+    /* ---------- Colours ---------- */
+    :root {
+      --navy: #0E2A47;
+      --navy-2: #163B61;
+      --gold: #C9A54C;
+      --ink: #16202B;
+      --muted: #5A6878;
+      --bg: #F5F7FA;
+      --surface: #FFFFFF;
+      --line: #DDE3EA;
+      --accent: #0F6E7A;
+      --accent-soft: #E4F2F3;
+      --on-navy: #E8EEF5;
+      --on-navy-muted: #A9B8C9;
+      --serif: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+      --sans: 'Inter', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+      color-scheme: light;
+      box-sizing: border-box;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --navy: #081624; --navy-2: #0F2740; --ink: #E6EBF1; --muted: #9EABBA;
+        --bg: #0B1622; --surface: #122133; --line: #22344A; --accent: #5EC2CC; --accent-soft: #123B42;
+        color-scheme: dark;
+      }
+    }
+    :root[data-theme="dark"] {
+      --navy: #081624; --navy-2: #0F2740; --ink: #E6EBF1; --muted: #9EABBA;
+      --bg: #0B1622; --surface: #122133; --line: #22344A; --accent: #5EC2CC; --accent-soft: #123B42;
+      color-scheme: dark;
+    }
+
+    /* ---------- Base ---------- */
+    *, *::before, *::after { box-sizing: inherit; }
+    html { scroll-behavior: smooth; scroll-padding-top: calc(64px + env(safe-area-inset-top, 0px)); }
+    body { margin: 0; font-family: var(--sans); font-size: 16px; line-height: 1.65; color: var(--ink); background: var(--bg); }
+    a { color: var(--accent); text-decoration: none; font-weight: 500; }
+    a:hover { text-decoration: underline; text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; border-radius: 4px; }
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 28px; }
+    .eyebrow { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin: 0 0 8px; }
+    h2 { font-family: var(--serif); font-size: clamp(1.8rem, 3.4vw, 2.4rem); line-height: 1.15; margin: 0 0 32px; }
+    h3 { margin: 0; }
+
+    /* ---------- Navigation ---------- */
+    .nav {
+      position: sticky; top: 0; z-index: 50;
+      background: var(--navy);
+      padding-top: env(safe-area-inset-top, 0px);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+    body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 60; background: var(--navy); }
+    .nav .container { display: flex; align-items: center; justify-content: space-between; gap: 24px; height: 64px; }
+    .brand { font-family: var(--serif); font-size: 1.2rem; font-weight: 700; color: #FFFFFF; white-space: nowrap; }
+    .brand:hover { text-decoration: none; }
+    .nav ul { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; overflow-x: auto; }
+    .nav ul a { display: block; padding: 6px 12px; border-radius: 6px; color: var(--on-navy-muted); font-size: 0.92rem; white-space: nowrap; }
+    .nav ul a:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.08); text-decoration: none; }
+
+    /* ---------- Hero ---------- */
+    .hero { background: linear-gradient(140deg, var(--navy) 0%, var(--navy-2) 100%); color: var(--on-navy); padding: 80px 0 64px; border-bottom: 3px solid var(--gold); }
+    .hero-grid { display: grid; grid-template-columns: 1fr 260px; gap: 56px; align-items: center; }
+    .hero .eyebrow { color: var(--gold); }
+    .hero h1 { font-family: var(--serif); font-size: clamp(2.6rem, 6vw, 4.2rem); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF; margin: 0 0 18px; }
+    .lead { font-size: 1.18rem; color: var(--on-navy); max-width: 600px; margin: 0 0 30px; }
+    .lead span { color: var(--on-navy-muted); }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 999px; font-size: 0.95rem; font-weight: 500; border: 1px solid rgba(255, 255, 255, 0.35); color: #FFFFFF; transition: background 0.15s ease, border-color 0.15s ease; }
+    .btn:hover { text-decoration: none; background: rgba(255, 255, 255, 0.1); border-color: #FFFFFF; }
+    .btn.primary { background: var(--gold); border-color: var(--gold); color: #0E2A47; }
+    .btn.primary:hover { background: #D8B865; }
+    .icons { display: flex; gap: 6px; margin-left: 6px; }
+    .icon { display: inline-flex; width: 40px; height: 40px; align-items: center; justify-content: center; border-radius: 50%; color: var(--on-navy-muted); }
+    .icon:hover { color: #FFFFFF; background: rgba(255, 255, 255, 0.1); }
+    .icon svg { width: 20px; height: 20px; fill: currentColor; }
+    .portrait { width: 260px; aspect-ratio: 1; border-radius: 50%; overflow: hidden; border: 4px solid rgba(201, 165, 76, 0.7); background: var(--navy-2); display: flex; align-items: center; justify-content: center; }
+    .portrait img { width: 100%; height: 100%; object-fit: cover; }
+    .portrait .initials { font-family: var(--serif); font-size: 4.5rem; font-weight: 700; color: var(--gold); }
+
+    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 56px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; overflow: hidden; }
+    .fact { background: rgba(8, 22, 36, 0.35); padding: 18px 20px; }
+    .fact strong { display: block; font-family: var(--serif); font-size: 1.25rem; color: #FFFFFF; line-height: 1.25; margin-bottom: 4px; }
+    .fact span { font-size: 0.86rem; color: var(--on-navy-muted); }
+
+    /* ---------- Sections ---------- */
+    section { padding: 88px 0; }
+    section.alt { background: var(--surface); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+
+    .about-grid { display: grid; grid-template-columns: 1.5fr 1fr; gap: 56px; }
+    .about-grid p { font-size: 1.06rem; margin: 0 0 18px; }
+    .about-grid p:last-child { margin-bottom: 0; }
+    .focus { background: var(--bg); border: 1px solid var(--line); border-radius: 12px; padding: 26px; }
+    section:not(.alt) .focus { background: var(--surface); }
+    .focus h3 { font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 14px; }
+    .focus ul { list-style: none; margin: 0; padding: 0; }
+    .focus li { padding: 10px 0; border-top: 1px solid var(--line); font-weight: 500; }
+    .focus li:first-child { border-top: 0; padding-top: 0; }
+
+    /* Timeline */
+    .timeline { position: relative; display: grid; gap: 22px; }
+    .role { display: grid; grid-template-columns: 190px 1fr; gap: 32px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 28px; }
+    section.alt .role { background: var(--bg); }
+    .when { font-size: 0.9rem; color: var(--muted); }
+    .when strong { display: block; color: var(--ink); font-weight: 600; }
+    .role h3 { font-size: 1.18rem; margin-bottom: 2px; }
+    .org { color: var(--accent); font-weight: 600; margin: 0 0 4px; }
+    .project-title { font-style: italic; color: var(--muted); margin: 0 0 12px; font-size: 0.95rem; }
+    .role ul { margin: 10px 0 0; padding-left: 1.1rem; }
+    .role li { margin-bottom: 8px; }
+    .role li::marker { color: var(--gold); }
+
+    /* Projects */
+    .projects { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 22px; }
+    .card { display: flex; flex-direction: column; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 26px; transition: box-shadow 0.2s ease, transform 0.2s ease, border-color 0.2s ease; }
+    section.alt .card { background: var(--bg); }
+    .card:hover { box-shadow: 0 12px 30px rgba(14, 42, 71, 0.12); transform: translateY(-3px); border-color: var(--accent); }
+    .card .meta { font-size: 0.8rem; color: var(--muted); margin: 0 0 8px; }
+    .card h3 { font-size: 1.15rem; line-height: 1.3; margin-bottom: 10px; }
+    .card p { margin: 0 0 16px; color: var(--muted); font-size: 0.96rem; }
+    .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
+    .tag { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
+    .card .more { margin-top: 16px; font-size: 0.92rem; }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
+    .skill-group { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 24px; }
+    section.alt .skill-group { background: var(--bg); }
+    .skill-group h3 { font-size: 1rem; margin-bottom: 14px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { font-size: 0.88rem; padding: 5px 12px; border: 1px solid var(--line); border-radius: 6px; background: var(--bg); }
+    section.alt .chip { background: var(--surface); }
+
+    /* Education */
+    .edu { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 22px; }
+    .edu .card:hover { transform: none; }
+
+    /* Contact */
+    .contact { text-align: center; }
+    .contact p { font-size: 1.1rem; color: var(--muted); max-width: 560px; margin: 0 auto 28px; }
+    .contact .actions { justify-content: center; }
+    .contact .btn { color: var(--ink); border-color: var(--line); }
+    .contact .btn:hover { background: var(--bg); border-color: var(--accent); }
+    .contact .btn.primary { color: #0E2A47; border-color: var(--gold); }
+
+    footer { background: var(--navy); color: var(--on-navy-muted); font-size: 0.86rem; padding: 26px 0 calc(26px + env(safe-area-inset-bottom, 0px)); }
+    footer .container { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+
+    /* ---------- Small screens ---------- */
+    @media (max-width: 880px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .portrait { width: 150px; order: -1; }
+      .portrait .initials { font-size: 2.8rem; }
+      .facts { grid-template-columns: repeat(2, 1fr); }
+      .about-grid { grid-template-columns: 1fr; gap: 32px; }
+      .role { grid-template-columns: 1fr; gap: 10px; }
+    }
+    @media (max-width: 560px) {
+      .container { padding: 0 18px; }
+      .brand { display: none; }
+      .hero { padding: 48px 0 44px; }
+      section { padding: 64px 0; }
+      .facts { grid-template-columns: 1fr; }
+      .role, .card { padding: 22px; }
+    }
+  </style>
 </head>
+
 <body>
-    <!-- Navigation -->
-    <nav>
-        <div class="container">
-            <div class="logo">MSS</div>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#experience">Experience</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#skills">Skills</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-content">
-            <h1>Hi, I'm Saad,<br>a <span class="highlight">data scientist.</span></h1>
-            <p class="subtitle">Transforming data into decisions, research into impact, and opportunities into change</p>
-            <div class="social-links">
-                <a href="https://linkedin.com/in/msaadsiddique/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-                <a href="https://github.com/MuhammadSaadSiddiqi" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-                <a href="mailto:Saadsiddique664@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-                <a href="tel:+447442715127" aria-label="Phone"><i class="fas fa-phone"></i></a>
+  <!-- ===== Navigation ===== -->
+  <nav class="nav" aria-label="Main">
+    <div class="container">
+      <a class="brand" href="#top">Saad Siddique</a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== Hero ===== -->
+  <header class="hero" id="top">
+    <div class="container">
+      <div class="hero-grid">
+        <div>
+          <p class="eyebrow">Data Scientist · London</p>
+          <h1>Saad Siddique</h1>
+          <p class="lead">I build data pipelines, forecasting models and causal analyses that turn messy data into evidence for decisions. <span>MPA in Data Science for Public Policy at LSE, with three years of industry analytics experience.</span></p>
+          <div class="actions">
+            <a class="btn primary" href="Resume_SaadSiddique.pdf">Download CV</a>
+            <a class="btn" href="#projects">View projects</a>
+            <div class="icons">
+              <a class="icon" href="https://www.linkedin.com/in/msaadsiddique/" aria-label="LinkedIn">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.450-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.850 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+              </a>
+              <a class="icon" href="https://github.com/MuhammadSaadSiddiqi" aria-label="GitHub">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
+              </a>
+              <a class="icon" href="mailto:Saadsiddique664@gmail.com" aria-label="Email">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 4h20a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zm10 8.2L2.5 6v.3l9.5 6.4 9.5-6.4V6L12 12.2z"/></svg>
+              </a>
             </div>
-            <a href="#about" class="cta-button">Learn More</a>
+          </div>
         </div>
-    </section>
+        <div class="portrait">
+          <img src="Picture/Picture.jpg" alt="Portrait of Saad Siddique" onerror="this.replaceWith(Object.assign(document.createElement('span'),{className:'initials',textContent:'SS'}))">
+        </div>
+      </div>
 
-    <!-- About Section -->
+      <div class="facts">
+        <div class="fact"><strong>LSE, Distinction</strong><span>MPA Data Science for Public Policy, first year</span></div>
+        <div class="fact"><strong>3 years</strong><span>Senior Analyst, Power Technology Research</span></div>
+        <div class="fact"><strong>Published RCT</strong><span>Journal of Development Economics</span></div>
+        <div class="fact"><strong>Clark Scholar</strong><span>Full tuition award, 2 recipients from Asia</span></div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== About ===== -->
     <section id="about">
-        <h2>About Me</h2>
-        <div class="about-content">
-            <div class="about-image">
-                <img src="Picture/Picture.jpg" alt="Muhammad Saad Siddique">
-            </div>
-            <div class="about-text">
-                <p>Hi, I'm Saad! I'm currently pursuing an MPA in Data Science for Public Policy at the <strong>London School of Economics</strong>, where I was awarded the David and Duncan Clark Scholarship—one of only two recipients from Asia.</p>
-                <p>I studied Economics and Mathematics at LUMS, and I'm currently working at the intersection of <strong>data science, policy research, and international development</strong>. I have hands-on experience building scalable analytics solutions and conducting rigorous research.</p>
-                <p>I'm proficient in using multiple tools and technologies, including Python, SQL, and Power BI. I place focus on <strong>getting things done right</strong> with data-driven insights.</p>
-                <p>I'm also the founder of <strong>PeerPathway</strong>, a social enterprise connecting students with mentors from top universities worldwide.</p>
-            </div>
+      <div class="container">
+        <p class="eyebrow">About</p>
+        <h2>Data science for decisions that matter</h2>
+        <div class="about-grid">
+          <div>
+            <p>I’m a data scientist with a background in economics and mathematics from LUMS, now completing an MPA in Data Science for Public Policy at the London School of Economics as a David and Duncan Clark Scholar.</p>
+            <p>Before LSE, I spent three years as a Senior Analyst at Power Technology Research, building forecasting frameworks, Power BI dashboards and research automation tools for Fortune 500 clients. I now work on randomised controlled trials and labour market research with the Asian Development Bank and LSE.</p>
+            <p>I work across the full pipeline: collecting data through APIs and scrapers, cleaning and merging large datasets, modelling with machine learning and causal inference, and presenting the results so that non-technical audiences can act on them.</p>
+          </div>
+          <div class="focus">
+            <h3>What I work on</h3>
+            <ul>
+              <li>Labour markets and inequality</li>
+              <li>Education and skills policy</li>
+              <li>Forecasting and market sizing</li>
+              <li>Causal inference and RCTs</li>
+              <li>Data pipelines and automation</li>
+            </ul>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Experience Section -->
-    <section id="experience">
-        <h2>Experience</h2>
-        <div class="experience-container">
-            <div class="experience-tabs">
-                <button class="experience-tab active" data-tab="tab1">Power Technology<br>Research</button>
-                <button class="experience-tab" data-tab="tab2">USAID - Export<br>Strategy</button>
-                <button class="experience-tab" data-tab="tab3">USAID - Stepwise<br>Guide</button>
-                <button class="experience-tab" data-tab="tab4">Research<br>Assistant</button>
+    <!-- ===== Experience ===== -->
+    <section id="experience" class="alt">
+      <div class="container">
+        <p class="eyebrow">Experience</p>
+        <h2>Where I’ve worked</h2>
+        <div class="timeline">
+
+          <article class="role">
+            <div class="when"><strong>Jul 2026 – Present</strong>London, UK</div>
+            <div>
+              <h3>Research Associate</h3>
+              <p class="org">Asian Development Bank</p>
+              <p class="project-title">Impact of EdTech on student learning</p>
+              <ul>
+                <li>Built a data pipeline to clean and merge multiple files with 1,700+ variables, resolving inconsistencies and attrition in a logged 20-step cleaning process.</li>
+                <li>Co-authoring a nationwide randomised controlled trial on the impact of EdTech on student learning in Bangladesh.</li>
+                <li>Produced summary statistics, balance checks and intent-to-treat estimates with ANCOVA in Stata for causal inference.</li>
+              </ul>
             </div>
-            <div class="experience-content">
-                <div class="experience-panel active" id="tab1">
-                    <div class="experience-header">
-                        <h3>Senior Business Analyst @ <a href="#" class="company">Power Technology Research</a></h3>
-                        <p class="date">June 2022 - August 2025</p>
-                    </div>
-                    <ul class="experience-list">
-                        <li>Led 4 consulting projects with constant client interaction, delivering PowerPoints with qualitative and quantitative insights</li>
-                        <li>Designed 3 Excel-based market sizing and forecasting models for electric vehicle demand globally, utilizing 100,000+ data points</li>
-                        <li>Led team to develop research automation tool using SERP API and OpenAI API, reducing secondary research time by 50%</li>
-                        <li>Created LinkedIn API tool to track company and employee data, increasing revenue by 20%</li>
-                        <li>Trained and managed teams in data analysis and market research to develop data-oriented recommendations for clients</li>
-                    </ul>
-                </div>
+          </article>
 
-                <div class="experience-panel" id="tab2">
-                    <div class="experience-header">
-                        <h3>Research Associate - Consultant @ <a href="#" class="company">USAID Investment Promotion Activity</a></h3>
-                        <p class="date">December 2023 - February 2024</p>
-                    </div>
-                    <ul class="experience-list">
-                        <li>Conducted interviews with government stakeholders and industry experts to understand barriers to exports</li>
-                        <li>Analyzed surgical products with highest export potential in US using data from Pakistan Bureau of Statistics and Trade Map at HS 8 code level</li>
-                        <li>Analyzed production capacity and market size of surgical instruments market in Pakistan through on-ground fieldwork</li>
-                        <li>Compiled comprehensive document highlighting strengths, weaknesses, opportunities, and challenges for surgical exports from Pakistan</li>
-                        <li>Delivered policy brief backed by data and interviews from industry experts</li>
-                    </ul>
-                </div>
-
-                <div class="experience-panel" id="tab3">
-                    <div class="experience-header">
-                        <h3>Research Associate - Consultant @ <a href="#" class="company">USAID Investment Promotion Activity</a></h3>
-                        <p class="date">February 2024 - June 2024</p>
-                    </div>
-                    <ul class="experience-list">
-                        <li>Devised first-of-its-kind stepwise process guide for traders to trade with US to promote Pakistan-US trade</li>
-                        <li>Performed desk review of available information and consolidated it in a well-structured draft</li>
-                        <li>Consulted with government stakeholders including Pakistan Business Council, TDAP, and SMEDA for review and feedback</li>
-                        <li>Consolidated information regarding trade regulations at product level by identifying products with highest potential</li>
-                    </ul>
-                </div>
-
-                <div class="experience-panel" id="tab4">
-                    <div class="experience-header">
-                        <h3>Research Assistant @ <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4921130" target="_blank" class="company">Gender Discrimination Study</a></h3>
-                        <p class="date">October 2022 - November 2023</p>
-                    </div>
-                    <p style="color: #94a3b8; margin-bottom: 1rem;"><em>Published in Journal of Development Economics</em></p>
-                    <ul class="experience-list">
-                        <li>Compiled and maintained database of 30 parameters for gender-based Randomized Control Trial study</li>
-                        <li>Conducted statistical analysis in Python on collected data, revealing that females paid more than males with no significant difference</li>
-                        <li>Converted raw Facebook conversation JSON data of 33,000+ messages between buyers and sellers into clean Excel file using Python</li>
-                        <li>Analyzed seller verbosity by gender using regression and confidence interval plots, revealing significantly greater talkative nature toward females</li>
-                        <li>Created literature-backed survey to analyze tone of sellers across genders and integrated it with Qualtrics</li>
-                        <li>Hired and led team of 36 interns for 3-week survey annotation exercise, revealing flirtatious tone toward female buyers</li>
-                    </ul>
-                </div>
+          <article class="role">
+            <div class="when"><strong>Feb 2026 – May 2026</strong>London, UK</div>
+            <div>
+              <h3>Graduate Research Assistant</h3>
+              <p class="org">London School of Economics</p>
+              <p class="project-title">Impact of women’s weekly hours on the hourly wage</p>
+              <ul>
+                <li>Analysed the convexity of jobs and labour market inequality by occupation using US CPS data, and replicated the analysis for South Korea.</li>
+                <li>Applied PCA, k-means, Gaussian mixture models and latent class analysis to classify occupations and build wage–hour profiles.</li>
+                <li>Prepared the preliminary analysis for a grant application to build a global inequality atlas.</li>
+              </ul>
             </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Jun 2022 – Aug 2025</strong>Lahore, Pakistan</div>
+            <div>
+              <h3>Senior Analyst</h3>
+              <p class="org">Power Technology Research</p>
+              <ul>
+                <li>Designed 10+ two-stage forecasting frameworks: scoring countries on 20 policy and infrastructure parameters, then modelling electric vehicle demand with logistic diffusion and Gompertz curves, improving forecast accuracy by 15%.</li>
+                <li>Built 10+ dynamic Power BI dashboards visualising over a million forecast data points, and presented insights to Fortune 500 clients.</li>
+                <li>Led a new business vertical, Matos AI, building a research automation tool with the SERP and OpenAI APIs that cut secondary research time by 50%.</li>
+                <li>Collaborated on a pipeline collecting employee-level LinkedIn data across 1,000+ industry types to identify high-growth regions, sectors and companies.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Dec 2023 – Jun 2024</strong>Pakistan</div>
+            <div>
+              <h3>Research Associate (Consultant)</h3>
+              <p class="org">USAID Investment Promotion Activity</p>
+              <ul>
+                <li>Identified surgical products with the highest US export potential using Pakistan Bureau of Statistics and Trade Map data at HS-8 level, and delivered a data-backed policy brief.</li>
+                <li>Wrote a first-of-its-kind stepwise guide for Pakistani traders exporting to the US, reviewed with the Pakistan Business Council, TDAP and SMEDA.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Oct 2022 – Nov 2023</strong>Lahore, Pakistan</div>
+            <div>
+              <h3>Research Assistant</h3>
+              <p class="org">Lahore University of Management Sciences</p>
+              <p class="project-title">Gender discrimination in online marketplaces – <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4921130">published in the Journal of Development Economics</a></p>
+              <ul>
+                <li>Converted 33,000+ multilingual Facebook buyer–seller messages from raw JSON into a clean analysis dataset using Python.</li>
+                <li>Used text analysis and econometrics to show that sellers were significantly more talkative with female buyers.</li>
+                <li>Conducted causal analysis on the RCT data on price differences between female and male buyers.</li>
+              </ul>
+            </div>
+          </article>
+
         </div>
+      </div>
     </section>
 
-    <!-- Projects Section -->
+    <!-- ===== Projects ===== -->
     <section id="projects">
-        <h2>Featured Projects</h2>
-        <div class="projects-grid">
-            <div class="project-card">
-                <a href="https://peerpathway.org" target="_blank">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">PeerPathway</h3>
-                        <p class="project-description">Online one-to-one mentoring platform connecting students with no access to career counseling with mentors from top-tier schools like UChicago, LSE, and Oxford.</p>
-                        <div class="project-tags">
-                            <span class="tag">Social Enterprise</span>
-                            <span class="tag">EdTech</span>
-                            <span class="tag">Mentoring</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
+      <div class="container">
+        <p class="eyebrow">Projects</p>
+        <h2>Selected work</h2>
+        <div class="projects">
 
-            <div class="project-card">
-                <a href="https://docs.google.com/document/d/1rcTpP8f4s6oZgUQGs3-KGR7jPZ5QLQmg/edit?tab=t.0" target="_blank">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Impact of Grading System</h3>
-                        <p class="project-description">Developed empirical framework to analyze student behavior under relative vs. absolute grading, adapting the Fehr-Schmidt model to capture behavioral shifts.</p>
-                        <div class="project-tags">
-                            <span class="tag">Behavioral Economics</span>
-                            <span class="tag">Research</span>
-                            <span class="tag">Python</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <article class="card">
+            <p class="meta">OECD · Sep 2026 – Present</p>
+            <h3>Education and skills policy using unconventional data</h3>
+            <p>Assessing the LinkedIn Economic Graph, the Anthropic Economic Index and the Adzuna API for coverage and granularity, and building an API and scraping pipeline to map skills in demand against the skills people have.</p>
+            <div class="tags"><span class="tag">APIs</span><span class="tag">Web scraping</span><span class="tag">Skills data</span></div>
+          </article>
 
-            <div class="project-card">
-                <a href="https://colab.research.google.com/drive/1wHJmFE8xXKCZ_WIe4sbYpYEaRca0p3UD?usp=sharing#scrollTo=Vr1hbH8itvbM" target="_blank">
-                    <div class="project-image"></div>
-                    <div class="project-content">
-                        <h3 class="project-title">Bitcoin Market Manipulation</h3>
-                        <p class="project-description">Built regression model showing 85% correlation between Bitcoin and altcoins using real-time data from CoinMarketCap API and PostgreSQL database.</p>
-                        <div class="project-tags">
-                            <span class="tag">Python</span>
-                            <span class="tag">SQL</span>
-                            <span class="tag">PostgreSQL</span>
-                        </div>
-                    </div>
-                </a>
-            </div>
+          <article class="card">
+            <p class="meta">Policy consultancy · Mar – Jun 2026</p>
+            <h3>IS-8 sector strategy for Bath and Bristol</h3>
+            <p>Two-stage random forest on 57 variables with a million data points each to find the 10 most important drivers by sector, followed by OLS, to produce a statistically backed local growth strategy.</p>
+            <div class="tags"><span class="tag">Random forest</span><span class="tag">OLS</span><span class="tag">Python</span></div>
+          </article>
+
+          <article class="card">
+            <p class="meta">LSE · PP434 Data Visualisation</p>
+            <h3>Interactive data visualisation portfolio</h3>
+            <p>Weekly interactive charts on inflation, health, employment, global emissions and wealth inequality, built in Vega-Lite from cleaned public data.</p>
+            <div class="tags"><span class="tag">Vega-Lite</span><span class="tag">JavaScript</span><span class="tag">Data cleaning</span></div>
+            <a class="more" href="portfolio/">View the portfolio →</a>
+          </article>
+
+          <article class="card">
+            <p class="meta">LSE · PP434 final project</p>
+            <h3>Machine learning and the gender pay gap</h3>
+            <p>Combining O*NET job characteristics with ONS earnings data to learn which features make jobs “greedy” and test how they relate to the UK gender pay gap.</p>
+            <div class="tags"><span class="tag">Machine learning</span><span class="tag">O*NET</span><span class="tag">ONS</span></div>
+            <a class="more" href="PP%20434%20Project/">View the project →</a>
+          </article>
+
+          <article class="card">
+            <p class="meta">Personal project · Feb – Jun 2022</p>
+            <h3>Algorithmic trading strategy</h3>
+            <p>Real-time data via SQL, buy and sell signals from moving averages, volume trends and RSI, with stop-loss, position sizing and drawdown controls. 82% signal accuracy in backtesting.</p>
+            <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Backtesting</span></div>
+          </article>
+
+          <article class="card">
+            <p class="meta">Personal project</p>
+            <h3>Bitcoin and altcoin market analysis</h3>
+            <p>Real-time data from the CoinMarketCap API stored in PostgreSQL, with a regression model showing an 85% correlation between Bitcoin and altcoins.</p>
+            <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">APIs</span><span class="tag">Regression</span></div>
+            <a class="more" href="https://colab.research.google.com/drive/1wHJmFE8xXKCZ_WIe4sbYpYEaRca0p3UD?usp=sharing">View the notebook →</a>
+          </article>
+
         </div>
+      </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills">
-        <h2>Skills & Expertise</h2>
-        <div class="skills-grid">
-            <div class="skill-category">
-                <h3>Programming & Tools</h3>
-                <div class="skill-list">
-                    <span class="skill-item">Python</span>
-                    <span class="skill-item">SQL</span>
-                    <span class="skill-item">MS Excel</span>
-                    <span class="skill-item">Power BI</span>
-                    <span class="skill-item">Tableau</span>
-                    <span class="skill-item">PostgreSQL</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>Data Science</h3>
-                <div class="skill-list">
-                    <span class="skill-item">Data Analytics</span>
-                    <span class="skill-item">Data Visualization</span>
-                    <span class="skill-item">Machine Learning</span>
-                    <span class="skill-item">LASSO Regression</span>
-                    <span class="skill-item">Statistical Analysis</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>Research & Analysis</h3>
-                <div class="skill-list">
-                    <span class="skill-item">Qualitative Research</span>
-                    <span class="skill-item">Quantitative Research</span>
-                    <span class="skill-item">Market Research</span>
-                    <span class="skill-item">Policy Analysis</span>
-                </div>
-            </div>
-
-            <div class="skill-category">
-                <h3>Soft Skills</h3>
-                <div class="skill-list">
-                    <span class="skill-item">Leadership</span>
-                    <span class="skill-item">Critical Thinking</span>
-                    <span class="skill-item">Client Presentations</span>
-                    <span class="skill-item">Team Management</span>
-                </div>
-            </div>
+    <!-- ===== Skills ===== -->
+    <section id="skills" class="alt">
+      <div class="container">
+        <p class="eyebrow">Skills</p>
+        <h2>Tools and methods</h2>
+        <div class="skills">
+          <div class="skill-group">
+            <h3>Languages and software</h3>
+            <div class="chips"><span class="chip">Python</span><span class="chip">R</span><span class="chip">SQL</span><span class="chip">Stata</span><span class="chip">Power BI</span><span class="chip">Excel</span><span class="chip">Qualtrics</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Machine learning</h3>
+            <div class="chips"><span class="chip">Random forest</span><span class="chip">LASSO</span><span class="chip">PCA</span><span class="chip">K-means</span><span class="chip">Gaussian mixtures</span><span class="chip">Deep learning</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Statistics and economics</h3>
+            <div class="chips"><span class="chip">Causal inference</span><span class="chip">RCTs</span><span class="chip">ANCOVA</span><span class="chip">Econometrics</span><span class="chip">Forecasting</span></div>
+          </div>
+          <div class="skill-group">
+            <h3>Data engineering and visualisation</h3>
+            <div class="chips"><span class="chip">APIs</span><span class="chip">Web scraping</span><span class="chip">Data pipelines</span><span class="chip">Vega-Lite</span><span class="chip">Dashboards</span></div>
+          </div>
         </div>
+      </div>
     </section>
 
-    <!-- Contact Section -->
-    <section id="contact">
-        <h2>Contact Me</h2>
-        <div class="contact-content">
-            <p>Whether it's a job opportunity, a collaboration,<br>or feedback on my portfolio, my inbox is open!</p>
-            <div class="contact-buttons">
-                <a href="mailto:Saadsiddique664@gmail.com" class="contact-btn">Send Email</a>
-            </div>
+    <!-- ===== Education and leadership ===== -->
+    <section id="education">
+      <div class="container">
+        <p class="eyebrow">Education and leadership</p>
+        <h2>Background</h2>
+        <div class="edu">
+          <article class="card">
+            <p class="meta">Sep 2025 – May 2027</p>
+            <h3>MPA, Data Science for Public Policy</h3>
+            <p>London School of Economics and Political Science. Overall Distinction in first year. David and Duncan Clark Scholar. Courses include Automated Data Visualisation for Policy Making and Deep Learning.</p>
+          </article>
+          <article class="card">
+            <p class="meta">Sep 2018 – May 2022</p>
+            <h3>BS, Mathematics and Economics (Computer Science)</h3>
+            <p>Lahore University of Management Sciences. National Outreach Program Scholar on a 120% scholarship for four years. Teaching assistant for Econometrics.</p>
+          </article>
+          <article class="card">
+            <p class="meta">Founder · Oct 2025 – Aug 2026</p>
+            <h3>PeerPathway</h3>
+            <p>A one-to-one mentoring platform for graduate school applicants from lower-middle-class backgrounds, with 20+ mentors from Harvard, Cambridge, Oxford and LSE and six successful placements.</p>
+          </article>
         </div>
+      </div>
     </section>
 
-    <!-- Footer -->
-    <footer>
-        <p>&copy; 2024 Muhammad Saad Siddique. All rights reserved.</p>
-    </footer>
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="alt contact">
+      <div class="container">
+        <p class="eyebrow">Contact</p>
+        <h2>Let’s talk</h2>
+        <p>I’m looking for data science roles where analysis shapes real decisions. I’d be glad to hear about opportunities or collaborations.</p>
+        <div class="actions">
+          <a class="btn primary" href="mailto:Saadsiddique664@gmail.com">Email me</a>
+          <a class="btn" href="https://www.linkedin.com/in/msaadsiddique/">LinkedIn</a>
+          <a class="btn" href="Resume_SaadSiddique.pdf">Download CV</a>
+        </div>
+      </div>
+    </section>
 
-    <script>
-        // Experience tabs functionality
-        const tabs = document.querySelectorAll('.experience-tab');
-        const panels = document.querySelectorAll('.experience-panel');
+  </main>
 
-        tabs.forEach(tab => {
-            tab.addEventListener('click', () => {
-                const targetTab = tab.getAttribute('data-tab');
-                
-                tabs.forEach(t => t.classList.remove('active'));
-                panels.forEach(p => p.classList.remove('active'));
-                
-                tab.classList.add('active');
-                document.getElementById(targetTab).classList.add('active');
-            });
-        });
+  <footer>
+    <div class="container">
+      <span>© 2026 Saad Siddique</span>
+      <span>London, UK</span>
+    </div>
+  </footer>
 
-        // Smooth scroll
-        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-            anchor.addEventListener('click', function (e) {
-                e.preventDefault();
-                const target = document.querySelector(this.getAttribute('href'));
-                if (target) {
-                    target.scrollIntoView({
-                        behavior: 'smooth',
-                        block: 'start'
-                    });
-                }
-            });
-        });
-    </script>
 </body>
 </html>
