@@ -88,7 +88,7 @@
     .portrait img { width: 100%; height: 100%; object-fit: cover; }
     .portrait .initials { font-family: var(--serif); font-size: 4.5rem; font-weight: 700; color: var(--gold); }
 
-    .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 56px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; overflow: hidden; }
+    .facts { display: grid; grid-template-columns: repeat(2, 1fr); gap: 1px; margin-top: 56px; background: rgba(255, 255, 255, 0.12); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 12px; overflow: hidden; }
     .fact { background: rgba(8, 22, 36, 0.35); padding: 18px 20px; }
     .fact strong { display: block; font-family: var(--serif); font-size: 1.25rem; color: #FFFFFF; line-height: 1.25; margin-bottom: 4px; }
     .fact span { font-size: 0.86rem; color: var(--on-navy-muted); }
@@ -131,6 +131,30 @@
     .tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; }
     .tag { font-size: 0.74rem; font-weight: 600; color: var(--accent); background: var(--accent-soft); padding: 4px 10px; border-radius: 999px; }
     .card .more { margin-top: 16px; font-size: 0.92rem; }
+
+    /* Tabs (Experience and Projects) */
+    .tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; padding: 4px; margin: 0 0 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; }
+    section.alt .tabs { background: var(--bg); }
+    .tab { border: 0; background: transparent; font: inherit; font-size: 0.92rem; font-weight: 500; color: var(--muted); padding: 8px 18px; border-radius: 999px; cursor: pointer; transition: background 0.15s ease, color 0.15s ease; }
+    .tab:hover { color: var(--ink); }
+    .tab[aria-selected="true"] { background: var(--navy); color: #FFFFFF; }
+    .tab:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+    .tab .count { margin-left: 6px; font-size: 0.8rem; opacity: 0.7; }
+    .panel[hidden] { display: none; }
+    .summary { margin: 10px 0 0; }
+
+    /* Live project cards are links */
+    a.card { color: inherit; font-weight: 400; }
+    a.card:hover { text-decoration: none; }
+    .card-top { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 8px; }
+    .card-top .meta { margin: 0; }
+    .live { display: inline-flex; align-items: center; gap: 6px; font-size: 0.74rem; font-weight: 600; color: #1F7A4D; background: #E3F4EA; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+    .live::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #2E9E63; }
+    .soon { display: inline-flex; align-items: center; font-size: 0.74rem; font-weight: 600; color: #8A6A1F; background: #F6EDD5; padding: 3px 10px; border-radius: 999px; white-space: nowrap; }
+    .card.upcoming { border-style: dashed; }
+    .card.upcoming:hover { transform: none; box-shadow: none; border-color: var(--line); }
+    .open { margin-top: 16px; font-size: 0.92rem; font-weight: 600; color: var(--accent); }
+    a.card:hover .open { text-decoration: underline; text-underline-offset: 3px; }
 
     /* Skills */
     .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
@@ -206,7 +230,7 @@
             <a class="btn" href="#projects">View projects</a>
             <div class="icons">
               <a class="icon" href="https://www.linkedin.com/in/msaadsiddique/" aria-label="LinkedIn">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.450-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.850 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
               </a>
               <a class="icon" href="https://github.com/MuhammadSaadSiddiqi" aria-label="GitHub">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .3a12 12 0 0 0-3.8 23.4c.6.1.8-.3.8-.6v-2.2c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1 1.8 2.8 1.3 3.5 1 0-.8.4-1.3.7-1.6-2.7-.3-5.5-1.3-5.5-6 0-1.2.5-2.3 1.3-3.1-.2-.4-.6-1.6 0-3.2 0 0 1-.3 3.4 1.2a11.5 11.5 0 0 1 6 0c2.3-1.5 3.3-1.2 3.3-1.2.6 1.6.2 2.8 0 3.2.9.8 1.3 1.9 1.3 3.2 0 4.6-2.8 5.6-5.5 5.9.5.4.9 1 .9 2.2v3.3c0 .3.1.7.8.6A12 12 0 0 0 12 .3"/></svg>
@@ -223,9 +247,7 @@
       </div>
 
       <div class="facts">
-        <div class="fact"><strong>LSE, Distinction</strong><span>MPA Data Science for Public Policy, first year</span></div>
         <div class="fact"><strong>3 years</strong><span>Senior Analyst, Power Technology Research</span></div>
-        <div class="fact"><strong>Published RCT</strong><span>Journal of Development Economics</span></div>
         <div class="fact"><strong>Clark Scholar</strong><span>Full tuition award, 2 recipients from Asia</span></div>
       </div>
     </div>
@@ -263,7 +285,15 @@
       <div class="container">
         <p class="eyebrow">Experience</p>
         <h2>Where I’ve worked</h2>
-        <div class="timeline">
+
+        <div class="tabs" role="tablist" aria-label="Type of experience">
+          <button class="tab" role="tab" id="tab-research" aria-controls="panel-research" aria-selected="true">Research<span class="count">3</span></button>
+          <button class="tab" role="tab" id="tab-professional" aria-controls="panel-professional" aria-selected="false">Professional<span class="count">2</span></button>
+          <button class="tab" role="tab" id="tab-leadership" aria-controls="panel-leadership" aria-selected="false">Leadership<span class="count">4</span></button>
+        </div>
+
+        <!-- Research experience -->
+        <div class="panel timeline" id="panel-research" role="tabpanel" aria-labelledby="tab-research">
 
           <article class="role">
             <div class="when"><strong>Jul 2026 – Present</strong>London, UK</div>
@@ -271,11 +301,7 @@
               <h3>Research Associate</h3>
               <p class="org">Asian Development Bank</p>
               <p class="project-title">Impact of EdTech on student learning</p>
-              <ul>
-                <li>Built a data pipeline to clean and merge multiple files with 1,700+ variables, resolving inconsistencies and attrition in a logged 20-step cleaning process.</li>
-                <li>Co-authoring a nationwide randomised controlled trial on the impact of EdTech on student learning in Bangladesh.</li>
-                <li>Produced summary statistics, balance checks and intent-to-treat estimates with ANCOVA in Stata for causal inference.</li>
-              </ul>
+              <p class="summary">I’m co-authoring a nationwide randomised controlled trial in Bangladesh with Dr Christine Ho on how EdTech affects student learning. I built the data pipeline that cleans and merges files with more than 1,700 variables through a logged 20-step process, and I run the causal analysis in Stata, from balance checks to intent-to-treat estimates with ANCOVA.</p>
             </div>
           </article>
 
@@ -285,37 +311,7 @@
               <h3>Graduate Research Assistant</h3>
               <p class="org">London School of Economics</p>
               <p class="project-title">Impact of women’s weekly hours on the hourly wage</p>
-              <ul>
-                <li>Analysed the convexity of jobs and labour market inequality by occupation using US CPS data, and replicated the analysis for South Korea.</li>
-                <li>Applied PCA, k-means, Gaussian mixture models and latent class analysis to classify occupations and build wage–hour profiles.</li>
-                <li>Prepared the preliminary analysis for a grant application to build a global inequality atlas.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="role">
-            <div class="when"><strong>Jun 2022 – Aug 2025</strong>Lahore, Pakistan</div>
-            <div>
-              <h3>Senior Analyst</h3>
-              <p class="org">Power Technology Research</p>
-              <ul>
-                <li>Designed 10+ two-stage forecasting frameworks: scoring countries on 20 policy and infrastructure parameters, then modelling electric vehicle demand with logistic diffusion and Gompertz curves, improving forecast accuracy by 15%.</li>
-                <li>Built 10+ dynamic Power BI dashboards visualising over a million forecast data points, and presented insights to Fortune 500 clients.</li>
-                <li>Led a new business vertical, Matos AI, building a research automation tool with the SERP and OpenAI APIs that cut secondary research time by 50%.</li>
-                <li>Collaborated on a pipeline collecting employee-level LinkedIn data across 1,000+ industry types to identify high-growth regions, sectors and companies.</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="role">
-            <div class="when"><strong>Dec 2023 – Jun 2024</strong>Pakistan</div>
-            <div>
-              <h3>Research Associate (Consultant)</h3>
-              <p class="org">USAID Investment Promotion Activity</p>
-              <ul>
-                <li>Identified surgical products with the highest US export potential using Pakistan Bureau of Statistics and Trade Map data at HS-8 level, and delivered a data-backed policy brief.</li>
-                <li>Wrote a first-of-its-kind stepwise guide for Pakistani traders exporting to the US, reviewed with the Pakistan Business Council, TDAP and SMEDA.</li>
-              </ul>
+              <p class="summary">Working with Prof. Almudena Sevilla, I studied how jobs that reward long hours shape labour market inequality, using US CPS data and replicating the analysis for South Korea. I classified occupations with PCA, k-means, Gaussian mixture models and latent class analysis to build wage–hour profiles, and the preliminary results supported a grant application for a global inequality atlas.</p>
             </div>
           </article>
 
@@ -324,12 +320,72 @@
             <div>
               <h3>Research Assistant</h3>
               <p class="org">Lahore University of Management Sciences</p>
-              <p class="project-title">Gender discrimination in online marketplaces – <a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4921130">published in the Journal of Development Economics</a></p>
-              <ul>
-                <li>Converted 33,000+ multilingual Facebook buyer–seller messages from raw JSON into a clean analysis dataset using Python.</li>
-                <li>Used text analysis and econometrics to show that sellers were significantly more talkative with female buyers.</li>
-                <li>Conducted causal analysis on the RCT data on price differences between female and male buyers.</li>
-              </ul>
+              <p class="project-title">Gender discrimination in online marketplaces – <a href="https://www.sciencedirect.com/science/article/abs/pii/S0304387825000914">published in the Journal of Development Economics</a></p>
+              <p class="summary">I contributed to Dr Sher Afghan Asad’s field experiment testing whether sellers treat female and male buyers differently online. I turned 33,000+ multilingual Facebook messages from raw JSON into a clean dataset, used text analysis and econometrics to show sellers were significantly more talkative with women, and analysed the RCT data on price differences.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Professional experience -->
+        <div class="panel timeline" id="panel-professional" role="tabpanel" aria-labelledby="tab-professional" hidden>
+
+          <article class="role">
+            <div class="when"><strong>Jun 2022 – Aug 2025</strong>Lahore, Pakistan</div>
+            <div>
+              <h3>Senior Analyst</h3>
+              <p class="org">Power Technology Research</p>
+              <p class="summary">For three years I built the forecasting and analytics behind the firm’s electric vehicle market research for Fortune 500 clients. I designed more than ten two-stage forecasting frameworks that improved accuracy by 15%, built Power BI dashboards covering over a million data points, and led a new AI vertical whose research automation tool cut secondary research time by half.</p>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Dec 2023 – Jun 2024</strong>Pakistan</div>
+            <div>
+              <h3>Research Associate (Consultant)</h3>
+              <p class="org">USAID Investment Promotion Activity</p>
+              <p class="summary">I worked on two trade policy projects to grow Pakistan’s exports to the US. I used product-level trade data to identify the surgical instruments with the most export potential and wrote a data-backed policy brief, then produced a first-of-its-kind stepwise export guide, reviewed with the Pakistan Business Council, TDAP and SMEDA.</p>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Leadership -->
+        <div class="panel timeline" id="panel-leadership" role="tabpanel" aria-labelledby="tab-leadership" hidden>
+
+          <article class="role">
+            <div class="when"><strong>Oct 2025 – Present</strong>London, UK</div>
+            <div>
+              <h3>Postgraduate Student Ambassador</h3>
+              <p class="org">London School of Economics</p>
+              <p class="summary">I represent LSE to prospective students, answering their questions on Unibuddy and leading campus tours for visitors from other universities. I’ve also supported open days, a university brand shoot and sustainability steward events.</p>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Oct 2025 – Aug 2026</strong>Online</div>
+            <div>
+              <h3>Founder</h3>
+              <p class="org"><a href="https://peerpathway.org">PeerPathway</a></p>
+              <p class="summary">I founded a one-to-one mentoring platform for graduate school applicants from lower-middle-class backgrounds. I onboarded more than 20 mentors from Harvard, Cambridge, Oxford and LSE, and the programme led to six successful placements.</p>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>Aug 2021 – May 2022</strong>Lahore, Pakistan</div>
+            <div>
+              <h3>Teaching Assistant</h3>
+              <p class="org">Lahore University of Management Sciences</p>
+              <p class="summary">I was a teaching assistant for two undergraduate courses: Calculus 1 (Aug – Dec 2021) and Econometrics (Jan – May 2022).</p>
+            </div>
+          </article>
+
+          <article class="role">
+            <div class="when"><strong>2020</strong>Lahore, Pakistan</div>
+            <div>
+              <h3>Lead Organiser</h3>
+              <p class="org">FiLUMS</p>
+              <p class="summary">I led FiLUMS, Pakistan’s biggest online film festival, in 2020.</p>
             </div>
           </article>
 
@@ -342,7 +398,34 @@
       <div class="container">
         <p class="eyebrow">Projects</p>
         <h2>Selected work</h2>
-        <div class="projects">
+
+        <div class="tabs" role="tablist" aria-label="Type of project">
+          <button class="tab" role="tab" id="tab-live" aria-controls="panel-live" aria-selected="true">Live projects<span class="count">2</span></button>
+          <button class="tab" role="tab" id="tab-other" aria-controls="panel-other" aria-selected="false">Other projects<span class="count">3</span></button>
+        </div>
+
+        <!-- Live projects: each card opens the project -->
+        <div class="panel projects" id="panel-live" role="tabpanel" aria-labelledby="tab-live">
+
+          <a class="card" href="portfolio/">
+            <div class="card-top"><p class="meta">LSE · PP434 Data Visualisation</p><span class="live">Live</span></div>
+            <h3>Interactive data visualisation portfolio</h3>
+            <p>Weekly interactive charts on inflation, health, employment, global emissions and wealth inequality, built in Vega-Lite from cleaned public data.</p>
+            <div class="tags"><span class="tag">Vega-Lite</span><span class="tag">JavaScript</span><span class="tag">Data cleaning</span></div>
+            <span class="open">Open portfolio →</span>
+          </a>
+
+          <article class="card upcoming">
+            <div class="card-top"><p class="meta">LSE · PP434 final project</p><span class="soon">Yet to come</span></div>
+            <h3>Machine learning and the gender pay gap</h3>
+            <p>Combining O*NET job characteristics with ONS earnings data to learn which features make jobs “greedy” and test how they relate to the UK gender pay gap.</p>
+            <div class="tags"><span class="tag">Machine learning</span><span class="tag">O*NET</span><span class="tag">ONS</span></div>
+          </article>
+
+        </div>
+
+        <!-- Other projects -->
+        <div class="panel projects" id="panel-other" role="tabpanel" aria-labelledby="tab-other" hidden>
 
           <article class="card">
             <p class="meta">OECD · Sep 2026 – Present</p>
@@ -359,34 +442,10 @@
           </article>
 
           <article class="card">
-            <p class="meta">LSE · PP434 Data Visualisation</p>
-            <h3>Interactive data visualisation portfolio</h3>
-            <p>Weekly interactive charts on inflation, health, employment, global emissions and wealth inequality, built in Vega-Lite from cleaned public data.</p>
-            <div class="tags"><span class="tag">Vega-Lite</span><span class="tag">JavaScript</span><span class="tag">Data cleaning</span></div>
-            <a class="more" href="portfolio/">View the portfolio →</a>
-          </article>
-
-          <article class="card">
-            <p class="meta">LSE · PP434 final project</p>
-            <h3>Machine learning and the gender pay gap</h3>
-            <p>Combining O*NET job characteristics with ONS earnings data to learn which features make jobs “greedy” and test how they relate to the UK gender pay gap.</p>
-            <div class="tags"><span class="tag">Machine learning</span><span class="tag">O*NET</span><span class="tag">ONS</span></div>
-            <a class="more" href="PP%20434%20Project/">View the project →</a>
-          </article>
-
-          <article class="card">
             <p class="meta">Personal project · Feb – Jun 2022</p>
             <h3>Algorithmic trading strategy</h3>
             <p>Real-time data via SQL, buy and sell signals from moving averages, volume trends and RSI, with stop-loss, position sizing and drawdown controls. 82% signal accuracy in backtesting.</p>
             <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Backtesting</span></div>
-          </article>
-
-          <article class="card">
-            <p class="meta">Personal project</p>
-            <h3>Bitcoin and altcoin market analysis</h3>
-            <p>Real-time data from the CoinMarketCap API stored in PostgreSQL, with a regression model showing an 85% correlation between Bitcoin and altcoins.</p>
-            <div class="tags"><span class="tag">PostgreSQL</span><span class="tag">APIs</span><span class="tag">Regression</span></div>
-            <a class="more" href="https://colab.research.google.com/drive/1wHJmFE8xXKCZ_WIe4sbYpYEaRca0p3UD?usp=sharing">View the notebook →</a>
           </article>
 
         </div>
@@ -419,11 +478,11 @@
       </div>
     </section>
 
-    <!-- ===== Education and leadership ===== -->
+    <!-- ===== Education ===== -->
     <section id="education">
       <div class="container">
-        <p class="eyebrow">Education and leadership</p>
-        <h2>Background</h2>
+        <p class="eyebrow">Education</p>
+        <h2>Where I studied</h2>
         <div class="edu">
           <article class="card">
             <p class="meta">Sep 2025 – May 2027</p>
@@ -433,12 +492,7 @@
           <article class="card">
             <p class="meta">Sep 2018 – May 2022</p>
             <h3>BS, Mathematics and Economics (Computer Science)</h3>
-            <p>Lahore University of Management Sciences. National Outreach Program Scholar on a 120% scholarship for four years. Teaching assistant for Econometrics.</p>
-          </article>
-          <article class="card">
-            <p class="meta">Founder · Oct 2025 – Aug 2026</p>
-            <h3>PeerPathway</h3>
-            <p>A one-to-one mentoring platform for graduate school applicants from lower-middle-class backgrounds, with 20+ mentors from Harvard, Cambridge, Oxford and LSE and six successful placements.</p>
+            <p>Lahore University of Management Sciences. National Outreach Program Scholar on a 120% scholarship for four years.</p>
           </article>
         </div>
       </div>
@@ -466,6 +520,22 @@
       <span>London, UK</span>
     </div>
   </footer>
+
+  <script>
+    // Switch between tabs (Research / Professional / Leadership, Live / Other)
+    document.querySelectorAll('[role="tablist"]').forEach(list => {
+      const tabs = list.querySelectorAll('[role="tab"]');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => {
+            const selected = t === tab;
+            t.setAttribute('aria-selected', selected);
+            document.getElementById(t.getAttribute('aria-controls')).hidden = !selected;
+          });
+        });
+      });
+    });
+  </script>
 
 </body>
 </html>
