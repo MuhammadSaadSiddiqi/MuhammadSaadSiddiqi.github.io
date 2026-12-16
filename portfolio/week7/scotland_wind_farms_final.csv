@@ -1,0 +1,349 @@
+site,capacity_mw,easting,northing,council
+Viking Wind Farm,443.0,443800,1161960,Shetland Islands
+Clyde Wind Farm,350.0,302500,617500,South Lanarkshire
+Whitelee,322.0,256800,645435,East Ayrshire
+South Kyle Wind Farm,240.0,254576,604980,East Ayrshire
+Kilgallioch wind farm,239.0,220844,569576,Dumfries and Galloway
+Stronelairg Wind Farm,227.7,247166,806833,Highland
+Dorenell Wind Farm (Previously Site A and B Scaut Hill),177.0,332000,829500,Moray
+Clyde Wind Farm Extension (Clyde 2),172.8,302328,624463,South Lanarkshire
+Griffin Wind farm,156.0,293600,744600,Perth and Kinross
+Fallago Rig,144.0,357000,660000,Scottish Borders
+Crystal Rig Wind Farm Phase 2a,138.0,367000,667500,Scottish Borders
+Harestanes,136.0,300000,595000,Dumfries and Galloway
+Black Law,124.0,289500,653500,South Lanarkshire
+Arecleoch Windfarm,120.0,221500,578500,South Ayrshire
+Hadyard Hill,120.0,226478,599253,South Ayrshire
+Bhlaraidh (previously Balmacaan),110.0,244194,817221,Highland
+Whitelee Windfarm Extension phase 2,109.0,254220,640867,East Ayrshire
+Whitelee Windfarm Extension Phase 1,108.0,256300,645000,East Ayrshire
+Dunmaglass Wind Farm,94.0,264000,820120,Highland
+Creag Riabhach Wind Farm,92.4,252589,928364,Highland
+Farr Wind Farm,92.0,273500,829000,Highland
+Brochloch Rig (formerly Windy Standard II),90.0,260200,602000,Dumfries and Galloway
+Kype Muir Wind Farm,88.4,271915,639557,South Lanarkshire
+Beinneun,85.0,220442,804419,Highland
+Hagshaw Hill (Repowering),84.0,282089,631116,South Lanarkshire
+Aikengall IIa Community Wind Farm,81.7,371793,666791,East Lothian
+Sandy Knowe Wind Farm,81.6,270100,610600,Dumfries and Galloway
+Limekiln Wind Farm,79.8,298654,961356,Highland
+Braes O'Doune,72.0,272590,710500,Stirling
+Gordonbush,70.0,284500,909500,Highland
+Enoch Hill,70.0,258401,609144,East Ayrshire
+Corriegarth,69.5,257500,813500,Highland
+Dersalloch,69.0,242150,603950,South Ayrshire
+Strathy North,67.7,281550,957550,Highland
+Kype Muir Wind Farm Extension,67.2,271915,639557,South Lanarkshire
+Benbrack Wind Farm,67.1,253199,599440,Dumfries and Galloway
+Berry Burn,66.7,311550,840550,Moray
+Galawhistle,66.0,275440,629090,East Ayrshire
+Moy Wind Farm (2nd Application),66.0,276947,835012,Highland
+Paul's Hill and Extension,65.0,311500,840500,Moray
+Crystal Rig Phase 1,62.5,368350,665650,Scottish Borders
+"Aikengall II, Wester Dod Community Wind Farm",60.8,369468,669455,East Lothian
+Mid Hill I,57.5,370540,786500,Aberdeenshire
+Mark Hill,56.0,225000,585000,South Ayrshire
+Corriemoillie,54.4,234700,867700,Highland
+Blackcraig,52.9,270500,582500,Dumfries and Galloway
+Baillie Wind Farm,52.5,302550,965650,Highland
+Harburnhead Wind Farm,51.7,304070,658330,West Lothian
+Middle Muir Wind Farm,51.0,286178,625826,South Lanarkshire
+Lochluichart,51.0,232030,866235,Highland
+Rothes Wind (Cairn Uish),50.6,318500,850500,Moray
+Camster,50.0,325800,947400,Highland
+Afton Wind Farm,50.0,262100,604100,East Ayrshire
+Glen Kyllachy Wind Farm,48.5,274500,827500,Highland
+Black Law Extension - 1a,48.4,289500,653500,South Lanarkshire
+Causeymire,48.3,336736,951086,Highland
+A'Chruach (Phase 1),48.3,194500,700500,Argyll and Bute
+Cumberhead Wind Farm,48.0,276581,632651,South Lanarkshire
+Hill of Towie (Drummuir),48.0,320000,860000,Moray
+Crossdykes,48.0,325400,587500,Dumfries and Galloway
+Aikengall,48.0,369468,669455,East Lothian
+Broken Cross (Former Surface Mine),48.0,285677,636040,South Lanarkshire
+Kilbraur Windfarm,47.5,278550,907550,Highland
+Gordonbush (extension),47.0,284604,912697,Highland
+Carraig Gheal,46.0,196465,721170,Argyll and Bute
+Douglas West and Dalquhandy Renewable Energy Project,45.0,280968,634257,South Lanarkshire
+Beinn an Tuirc Phase 2,43.7,173950,636900,Argyll and Bute
+Fairburn,43.0,242550,852250,Highland
+Windy Rig Wind Farm,43.0,261700,600000,Dumfries and Galloway
+Dalquhandy Windfarm,42.0,214836,591232,South Ayrshire
+Rothes Wind Farm (Extension) (II),41.4,318500,850500,Moray
+Edinbane Wind Farm,41.4,134353,850769,Highland
+Millennium Windfarm,40.0,225679,810840,Highland
+Tom Nan Clach,39.0,286401,835189,Highland
+Longpark,38.0,348050,642050,Scottish Borders
+Achany Wind Farm,38.0,252350,904150,Highland
+Earlsburn,37.5,269652,688422,Stirling
+Clashindarroch,37.0,348000,831000,Aberdeenshire
+Novar Wind Farm (Extension),36.8,255500,871500,Highland
+Minsca,36.8,313821,581690,Dumfries and Galloway
+Drumderg,36.8,324500,748500,Perth and Kinross
+Ewe Hill (extension),36.8,315000,580000,Dumfries and Galloway
+Camster II,36.0,328795,948360,Highland
+Auchrobert Wind Farm,36.0,275154,638500,South Lanarkshire
+Andershaw,36.0,283500,625500,South Lanarkshire
+Airies Farm,35.0,229266,548481,Dumfries and Galloway
+Blary Hill Wind Farm,35.0,170381,636538,Argyll and Bute
+Halsary Wind Farm,34.0,315749,950081,Highland
+Pines Burn Wind Farm,33.6,353795,606879,Scottish Borders
+Cruach Mhor,33.3,203500,687400,Argyll and Bute
+Sanquhar Community Windfarm,32.4,270311,607479,Dumfries and Galloway
+Calliachar,32.2,285000,750000,Perth and Kinross
+Bowbeat Emly Bank / Rough Side,31.2,333000,646200,Scottish Borders
+Tormywheel,30.75,295290,658102,West Lothian
+Dalswinton,30.0,295000,589000,Dumfries and Galloway
+Solwaybank Wind Farm,30.0,329413,578978,Dumfries and Galloway
+West Browncastle,30.0,261117,642821,South Lanarkshire
+Dungavel Hill,29.9,267954,636995,South Lanarkshire
+Coire Na Cloiche Wind Farm,29.9,258937,878023,Highland
+Quixwood Moor,29.9,378028,663859,Scottish Borders
+Hill of Stroupster Windfarm,29.9,334250,966250,Highland
+Hare Hill Extension,29.8,265320,609703,East Ayrshire
+Beinn Tharsuinn Windfarm Project,29.8,261700,881900,Highland
+Dun Law Extension,29.8,347276,655153,Scottish Borders
+Beinn an Tuirc,29.7,173950,636900,Argyll and Bute
+Penmanshiel Wind Farm,28.7,380006,667129,Scottish Borders
+Black Hill (Borders),28.6,373000,656300,Scottish Borders
+Drone Hill,28.6,383719,667227,Scottish Borders
+Kelburn,28.0,224000,655000,North Ayrshire
+Calder Water Community Wind Farm,28.0,260869,640428,South Lanarkshire
+Hill of Glaschyle Wind Farm,27.6,303306,847855,Moray
+Toddleburn,27.6,345050,653150,Scottish Borders
+Glenchamber Wind Farm,27.5,223765,566671,Dumfries and Galloway
+West Benhar wind farm,27.2,289560,661750,North Lanarkshire
+Green Knowes,27.0,296850,707550,Perth and Kinross
+Bad a Cheo Wind Farm,26.7,316615,948900,Highland
+Glens of Foudland,26.0,361900,837400,Aberdeenshire
+Burnhead,26.0,289158,670199,Falkirk
+Burnfoot Hill,26.0,290135,703250,Clackmannanshire
+Hagshaw Hill Wind Farm Extension,26.0,279000,632000,South Lanarkshire
+Whiteside Hill,25.3,271440,608920,Dumfries and Galloway
+Minnygap,25.0,303800,596000,Dumfries and Galloway
+Little Raith Farm,25.0,322245,692552,Fife
+Easter Tulloch Wind Farm (Tullo Extension),25.0,375955,771728,Aberdeenshire
+Assel Valley Wind Farm,25.0,223370,595995,South Ayrshire
+Rosehall Hill Forest Windfarm,24.7,249550,903550,Highland
+Inverclyde Wind Farm (Corlic Hill),24.0,229563,672854,Inverclyde
+Ardrossan,24.0,223500,642500,North Ayrshire
+Greengairs East Wind Farm,24.0,280551,669203,North Lanarkshire
+Beinneun Windfarm Extension,23.8,220442,804419,Highland
+Ben Aketil,23.0,132500,846500,Highland
+Freasdail Wind Farm,22.5,182440,659197,Argyll and Bute
+Earlsburn North (Kingsburn) Wind Farm,22.5,268000,690500,Stirling
+Burn of Whilk,22.5,329650,941550,Highland
+North Rhins,22.0,201980,557960,Dumfries and Galloway
+Glenkerie Wind Farm,22.0,310453,628117,Scottish Borders
+Glen App,22.0,208880,571432,Dumfries and Galloway
+Brochloch Rig 1 (formerly Windy Standard),21.6,261500,602500,Dumfries and Galloway
+Limekiln Wind Farm (Extension),21.0,300298,961309,Highland
+Crystal Rig Extension II,20.7,366000,669000,East Lothian
+Cour Wind Farm,20.5,181005,648528,Argyll and Bute
+Tralorg Wind Farm,20.0,221728,598656,South Ayrshire
+Craigengelt,20.0,272451,686495,Stirling
+Kilbraur Windfarm Farlary - Extension,20.0,283124,902064,Highland
+Artfield Fell,19.5,222500,567500,Dumfries and Galloway
+An Suidhe,19.3,200483,707563,Argyll and Bute
+Pearie Law Wind Farm,19.2,302205,659690,West Lothian
+Kirk Hill Wind Farm,18.8,226190,604790,South Ayrshire
+Wathegar 2 Wind Farm,18.5,329103,950291,Highland
+Mid Hill - Phase II,18.4,370540,786500,Aberdeenshire
+Earlseat,18.4,332961,698416,Fife
+Kildrummy Windfarm,18.4,357655,815170,Aberdeenshire
+Wether Hill,18.2,270000,594000,Dumfries and Galloway
+Lochluichart (Extension),18.0,230678,869136,Highland
+Edintore Wind Farm,18.0,342422,846573,Moray
+Wardlaw Wood,18.0,224900,651200,North Ayrshire
+Millour Hill Community Windfarm,18.0,225843,652080,North Ayrshire
+Tullo Farm,17.5,387283,785873,Aberdeenshire
+Dun Law,17.2,347069,657344,Scottish Borders
+Meall an Tuirc Wind Farm,17.0,255500,871500,Highland
+Boyndie Airfield,16.7,361978,864118,Aberdeenshire
+Langhope Rig,16.0,340680,620050,Scottish Borders
+Howpark Wind Farm,16.0,382529,667205,Scottish Borders
+Deucheran Hill,15.8,177000,643000,Argyll and Bute
+Carscreugh Renewable Energy Park,15.3,225000,555000,Dumfries and Galloway
+Black Law Extension - 1b,15.0,289500,653500,South Lanarkshire
+Cnoc Donn Arnicle,15.0,175200,637600,Argyll and Bute
+Nutberry Wind Farm,15.0,279021,635662,South Lanarkshire
+Clachan Flats Wind Farm,15.0,217950,714520,Argyll and Bute
+Millennium Extension II,15.0,225679,810840,Highland
+Tullymurdoch Wind Farm,14.4,319575,752228,Perth and Kinross
+Bankend Rig,14.3,265553,633692,South Lanarkshire
+Pates Hill,14.0,299130,659300,West Lothian
+Ewe Hill,13.8,315000,580000,Dumfries and Galloway
+Pentland Road Wind Farm,13.8,135500,938700,Na h-Eileanan Siar
+Crystal Rig Wind Farm Phase III,13.8,366700,670500,East Lothian
+Hare Hill (East Ayrshire),13.2,265320,609703,East Ayrshire
+Boulfruich,13.0,315500,935500,Highland
+Tangy Wind Farm/Tangy 1,12.8,168500,628500,Argyll and Bute
+Gordonstown Hill Wind Farm,12.5,371136,841396,Aberdeenshire
+Muirhall,12.3,300605,653760,South Lanarkshire
+Dummuie,12.3,358600,840300,Aberdeenshire
+Rhodders Wind Farm,12.0,289525,702720,Clackmannanshire
+Methlick Farmers Wind Energy Project,12.0,385500,837500,Aberdeenshire
+Tod Hill Farm Wind Turbines,12.0,284064,683742,Falkirk
+Middleton Wind Farm,12.0,253158,656019,East Renfrewshire
+Allt Dearg Wind Farmers LLP,10.8,182893,676616,Argyll and Bute
+Burnfoot East Wind Farm (further extension),10.8,290930,703230,Clackmannanshire
+Binn Eco Park - Wind Farm,10.0,317830,713430,Perth and Kinross
+Achlachan Wind Farm,10.0,315200,952100,Highland
+Millennium Extension,10.0,225200,810300,Highland
+Glenurquhart and Strathglass Wind Farm project,10.0,234250,824290,Highland
+Wathegar wind farm,10.0,328540,950761,Highland
+Craig Wind Farm,10.0,331995,586055,Dumfries and Galloway
+Westfield,10.0,319640,695487,Fife
+Meikle Carewe,10.0,383200,792000,Aberdeenshire
+Spurness Wind Farm Repowering,10.0,360531,1033828,Orkney Islands
+Cairnborrow,10.0,346153,841867,Aberdeenshire
+Tullo Wind Farm South (Ext.),10.0,375388,770733,Aberdeenshire
+Lochelbank Wind Farm II,9.6,311440,713477,Perth and Kinross
+Hill of Tillymorgan (Kirkton Farm) Wind turbines,9.6,363363,828345,Aberdeenshire
+Land at Overside and Greenwellheads Farms,9.2,406123,854692,Aberdeenshire
+Lochend Wind Farm,9.2,326691,968145,Highland
+NEILSTON WIND FARM,9.2,245292,653952,East Renfrewshire
+Welton Of Creuchies,9.2,321622,750192,Perth and Kinross
+Balmurrie Fell Wind Farm,9.1,238626,555982,Dumfries and Galloway
+Torrance Farm,9.0,290842,665671,North Lanarkshire
+"Bendealt Wind Farm, Highland",9.0,255500,871000,Highland
+Point Wind / Beinn Ghrideag Farm,9.0,136899,933106,Na h-Eileanan Siar
+Blantyre Muir Wind Farm,9.0,268888,651781,South Lanarkshire
+Drumduff,8.5,288877,669339,Falkirk
+Watsonhead Wind Farm,8.4,284443,655006,North Lanarkshire
+Muirhall South,8.3,299342,652838,South Lanarkshire
+Barlockhart Moor,8.1,221183,555886,Dumfries and Galloway
+Hagshaw Hill Wind Farm,7.8,278980,630740,South Lanarkshire
+Hagshaw Hill Wind Farm,7.8,278965,630750,South Lanarkshire
+Beinn Ghlas Wind Farm,7.8,196500,726000,Argyll and Bute
+St John Hill,7.7,383502,778054,Aberdeenshire
+St. Johns Hill,7.65,383500,777500,Aberdeenshire
+BROWNIELEYS - 3 WIND TURBINES,7.5,376967,772114,Aberdeenshire
+Lairg Wind Farm,7.5,261293,903916,Highland
+GlaxoSmithKline Wind Project,7.5,234144,636959,North Ayrshire
+Blantyre Muir Wind Farm extension,7.5,268888,651781,South Lanarkshire
+Tullo Wind Farm North Extension (Shiels Wind Farm),7.5,375080,772580,Aberdeenshire
+Ardoch and Over Enoch Wind Farm (Ardoch),7.2,258534,649697,East Renfrewshire
+Hill of Fiddes,6.9,393495,824485,Aberdeenshire
+Clentrie Wind Farm (Gevens),6.9,322212,692370,Fife
+Hill of Skilmafilly Cloffrickford (Denmore) Wind Farm,6.9,390213,840362,Aberdeenshire
+Shielburn Farm,6.9,367618,845637,Aberdeenshire
+Hoprigshiels Community Wind Farm,6.9,375631,669803,Scottish Borders
+Hillhead of Auquhirie,6.9,328500,785500,Aberdeenshire
+Auchadaduie Wind Farm,6.9,169193,633969,Argyll and Bute
+Lochcarnan Community Windfarm,6.9,77451,828569,Na h-Eileanan Siar
+Deuchries,6.9,363290,855792,Aberdeenshire
+Jacksbank Wind Farm (Glenbervie),6.8,376574,783246,Aberdeenshire
+Muirhall Extension,6.8,299342,652838,South Lanarkshire
+Ark Hill,6.4,335700,742600,Angus
+Middle Balbeggie Wind Turbines,6.4,327760,696279,Fife
+Millour Hill Community Windfarm (Extension),6.4,225498,652662,North Ayrshire
+Achairn,6.2,329950,950650,Highland
+Tangy Wind Farm Extension/Tangy 2,6.0,177000,626200,Argyll and Bute
+Srondoire Community Wind Farm,6.0,182700,676700,Argyll and Bute
+Carcant Windfarm,6.0,336250,652850,Scottish Borders
+St Fergus Moss Wind Farm,6.0,405416,853549,Aberdeenshire
+Ardrossan Extension,6.0,223500,642500,North Ayrshire
+Lochhead Farm,6.0,275500,646500,South Lanarkshire
+Torrance Farm Wind Park Extension,5.7,290908,666200,North Lanarkshire
+Clochnahill Wind Farm,5.2,382413,782503,Aberdeenshire
+Forss Wind Farm (Extension),5.2,302000,969500,Highland
+Pogbie Wind Farm 1,5.1,347905,659047,Scottish Borders
+Kinegar Quarry,5.0,377377,671362,Scottish Borders
+House O'Hill,5.0,397560,859107,Aberdeenshire
+Burgar Hill,5.0,334300,1026200,Orkney Islands
+Phase 1 Bettyhill Wind Farm,5.0,272326,962920,Highland
+Hill of Lybster,4.9,302000,969500,Highland
+Pogbie Wind Farm 2,4.8,347360,661013,East Lothian
+Deuchries Windfarm (extension) (Bradley 2),4.7,363721,853713,Aberdeenshire
+National Wind Turbine Test Site,4.7,256500,646500,East Renfrewshire
+Milton of Fisherie Wind Cluster,4.6,375067,859014,Aberdeenshire
+Brotherton (formerly Paul Matthew Hill wind turbines),4.6,377397,769309,Aberdeenshire
+Mossmorran Wind Farm,4.6,318109,689419,Fife
+Ben Aketil Extension,4.6,132500,846500,Highland
+Netherton of Windyhills,4.6,348948,857294,Moray
+Beinn Tharsuinn Extension (Beinn nan Oighrean),4.6,266440,879840,Highland
+Droop Hill Wind Farm x,4.6,375708,781360,Aberdeenshire
+Strath of Brydock,4.6,365391,859727,Aberdeenshire
+Backhill of Yonderton Wind Cluster,4.6,375188,855296,Aberdeenshire
+Muirake,4.6,356817,858161,Aberdeenshire
+Greenhill Croft,4.6,388080,856083,Aberdeenshire
+Haddo,4.6,381628,837639,Aberdeenshire
+North Yell Wind Farm (Garth Community Wind Farm),4.5,454471,1198506,Shetland Islands
+Keith Hill,4.5,348373,658532,Scottish Borders
+Little Byth,4.5,382764,857480,Aberdeenshire
+Hammar's Hill,4.3,338644,1023698,Orkney Islands
+Ardoch and Over Enoch Wind Farm (Over Enoch),4.3,258600,648600,East Renfrewshire
+Greendykeside,4.0,281134,670403,North Lanarkshire
+Burnfoot Hill Extension,4.0,290393,703943,Perth and Kinross
+Michelin Tyre Co Ltd - Dundee,4.0,345050,732750,Dundee City
+Bilbster Wind Farm,3.9,327150,951850,Highland
+Arnish Moor,3.9,139155,929460,Na h-Eileanan Siar
+Burradale Hill,3.7,442500,1142500,Shetland Islands
+St Johns Wells Wind Cluster Extension,3.2,379960,836480,Aberdeenshire
+Skelmonae Wind Farm,3.2,388702,836734,Aberdeenshire
+Gremista Wind Farm,3.0,446287,1145628,Shetland Islands
+Cathkin Braes Wind Farm (Castlemilk),3.0,261220,658203,Glasgow City
+Loch Sminig Wind Project,2.7,137480,952680,Na h-Eileanan Siar
+Bu Farm,2.7,362283,1023560,Orkney Islands
+Rothiesholm,2.7,362283,1023560,Orkney Islands
+Cairnmore Farm,2.6,351086,825261,Aberdeenshire
+Forss Wind Farm,2.6,302000,969500,Highland
+Woodlands Wind Farm,2.6,279826,639404,South Lanarkshire
+Craig Wind Farm (Extension),2.5,202000,557000,Dumfries and Galloway
+Hill of Easterton,2.5,376449,831808,Aberdeenshire
+GlaxoSmithKline Wind Project (Turbine 4),2.5,235111,636360,North Ayrshire
+Damhead Farm,2.5,279061,663992,North Lanarkshire
+Mains of Hatton,2.4,396115,858370,Aberdeenshire
+Brockholes Wind Cluster,2.4,382080,663751,Scottish Borders
+St John's Well,2.4,380570,837410,Aberdeenshire
+Upper Ardgrain Wind Farm,2.4,396508,835110,Aberdeenshire
+West Knock Wind Cluster,2.4,398494,844840,Aberdeenshire
+Castle of Auchry Farm,2.4,373109,821437,Aberdeenshire
+Rosehill Wind Turbines,2.4,286252,686188,Stirling
+Plascow wind cluster,2.4,287380,563820,Dumfries and Galloway
+Gawnsmoss Cluster,2.4,363483,859316,Aberdeenshire
+Auchinderran Wind Farm,2.4,361419,854774,Aberdeenshire
+LADEHEAD FARM - WIND TURBINES,2.4,279142,641223,South Lanarkshire
+Thorfinn Wind Farm - NM2000,2.3,334790,1025240,Orkney Islands
+"Burgar Hill (land Near), Evie",2.3,334300,1026200,Orkney Islands
+Bogenlea Farm,2.3,382155,852949,Aberdeenshire
+Denhill,2.3,379611,835693,Aberdeenshire
+Courtstone Wind Turbine,2.3,384413,833537,Aberdeenshire
+Stroupster Wind Farm - additional turbine,2.3,333969,965435,Highland
+Gairnieston Farm,2.3,374750,856031,Aberdeenshire
+Strath of Brydock - Extension,2.3,365391,859727,Aberdeenshire
+Boyndie Airfield Extension,2.3,361206,863606,Aberdeenshire
+Mornflake Oats Wind Turbine,2.3,361543,863513,Aberdeenshire
+The Rosti Factory,2.2,276956,649658,South Lanarkshire
+"West Hill, Flotta",2.0,335252,993820,Orkney Islands
+Hill of Easterton Extension,2.0,376449,831808,Aberdeenshire
+Goathill Quarry Turbine,2.0,317941,688959,Fife
+Myres Hill,1.8,256840,646620,East Renfrewshire
+Gallowhill,1.8,344124,1043753,Orkney Islands
+Flotta,1.8,336770,995385,Orkney Islands
+Barns of Ayre Wind Turbines (2),1.8,358890,1004047,Orkney Islands
+Hill of Balquhindachy extension,1.7,385642,842482,Aberdeenshire
+Upper Wheedlemont Farm,1.7,347391,826203,Aberdeenshire
+Easter Tolmauds,1.6,362478,807524,Aberdeenshire
+North Red Bog,1.6,399555,855289,Aberdeenshire
+Myreton Crossroads,1.6,349741,856864,Moray
+"F M C Land, Pitreavie Business Park",1.5,310145,685510,Fife
+Hill of Lybster (Wind Turbine - Extension),1.5,302481,969366,Highland
+Southrigg,1.5,291875,665563,North Lanarkshire
+Monan Hill Wind Turbines,1.5,114171,904933,Na h-Eileanan Siar
+Ferneylea Farm,1.5,373982,669162,East Lothian
+FMC Technologies,1.5,310010,685787,Fife
+Marshill Farm,1.5,278551,645431,South Lanarkshire
+Skeddoway Farm Wind Turbine,1.5,328104,697699,Fife
+Thorfinn Wind Farm - NM1500,1.5,334600,1025700,Orkney Islands
+Noble Foods,1.5,328104,697428,Fife
+Bonerbo Wind Turbines,1.5,353841,707688,Fife
+Easter Melrose Wind Energy Project,1.5,375187,863494,Aberdeenshire
+Craigannet Farm Wind Turbine,1.5,271250,685550,Stirling
+New Holland,1.0,350053,1003214,Orkney Islands
+Moorhouse Farm,1.0,384415,667894,Scottish Borders
+"Arbikie, Inverkeilor - Green Hydrogen Project & Wind Turbine",1.0,365870,750797,Angus
+Sunnyside wind cluster,1.0,276612,611178,Dumfries and Galloway
+Yonderton Farm,1.0,403588,837834,Aberdeenshire
+Lower Rumster wind turbine,0.2,321714,936327,Highland
