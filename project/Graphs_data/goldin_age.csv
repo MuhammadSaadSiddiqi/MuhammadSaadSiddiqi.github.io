@@ -1,0 +1,71 @@
+split,group,rank,age_bin,share,n,top
+Deciles,D1,1,20-24,0.3904,28142,Least greedy group
+Deciles,D1,1,25-34,0.3675,39924,Least greedy group
+Deciles,D1,1,35-44,0.4334,35546,Least greedy group
+Deciles,D1,1,45-54,0.4658,37756,Least greedy group
+Deciles,D1,1,55-64,0.4641,28303,Least greedy group
+Deciles,D2,2,20-24,0.5663,26844,Other groups
+Deciles,D2,2,25-34,0.489,38949,Other groups
+Deciles,D2,2,35-44,0.5112,33571,Other groups
+Deciles,D2,2,45-54,0.5745,34814,Other groups
+Deciles,D2,2,55-64,0.6017,27170,Other groups
+Deciles,D3,3,20-24,0.3564,14810,Other groups
+Deciles,D3,3,25-34,0.3447,32864,Other groups
+Deciles,D3,3,35-44,0.3412,32697,Other groups
+Deciles,D3,3,45-54,0.3404,36753,Other groups
+Deciles,D3,3,55-64,0.3432,28136,Other groups
+Deciles,D4,4,20-24,0.5741,23353,Other groups
+Deciles,D4,4,25-34,0.5112,46912,Other groups
+Deciles,D4,4,35-44,0.5086,39509,Other groups
+Deciles,D4,4,45-54,0.5431,37714,Other groups
+Deciles,D4,4,55-64,0.5448,27638,Other groups
+Deciles,D5,5,20-24,0.4569,10746,Other groups
+Deciles,D5,5,25-34,0.3311,25193,Other groups
+Deciles,D5,5,35-44,0.3505,24145,Other groups
+Deciles,D5,5,45-54,0.4091,23773,Other groups
+Deciles,D5,5,55-64,0.4623,17528,Other groups
+Deciles,D6,6,20-24,0.5124,11064,Other groups
+Deciles,D6,6,25-34,0.4272,26752,Other groups
+Deciles,D6,6,35-44,0.4116,23491,Other groups
+Deciles,D6,6,45-54,0.4354,22752,Other groups
+Deciles,D6,6,55-64,0.4555,16088,Other groups
+Deciles,D7,7,20-24,0.4874,11203,Other groups
+Deciles,D7,7,25-34,0.5007,34061,Other groups
+Deciles,D7,7,35-44,0.5347,35422,Other groups
+Deciles,D7,7,45-54,0.5729,39757,Other groups
+Deciles,D7,7,55-64,0.5888,31693,Other groups
+Deciles,D8,8,20-24,0.4647,12466,Other groups
+Deciles,D8,8,25-34,0.505,57736,Other groups
+Deciles,D8,8,35-44,0.514,65113,Other groups
+Deciles,D8,8,45-54,0.5339,65031,Other groups
+Deciles,D8,8,55-64,0.5395,45573,Other groups
+Deciles,D9,9,20-24,0.5608,13480,Other groups
+Deciles,D9,9,25-34,0.5434,59792,Other groups
+Deciles,D9,9,35-44,0.5078,63029,Other groups
+Deciles,D9,9,45-54,0.511,63626,Other groups
+Deciles,D9,9,55-64,0.5178,46266,Other groups
+Deciles,D10,10,20-24,0.5463,5603,Greediest group
+Deciles,D10,10,25-34,0.5321,38509,Greediest group
+Deciles,D10,10,35-44,0.4817,45149,Greediest group
+Deciles,D10,10,45-54,0.4573,45222,Greediest group
+Deciles,D10,10,55-64,0.4261,33563,Greediest group
+Quartiles,Q1,1,20-24,0.4794,60794,Least greedy group
+Quartiles,Q1,1,25-34,0.4355,92146,Least greedy group
+Quartiles,Q1,1,35-44,0.4772,81407,Least greedy group
+Quartiles,Q1,1,45-54,0.5209,85691,Least greedy group
+Quartiles,Q1,1,55-64,0.5366,65330,Least greedy group
+Quartiles,Q2,2,20-24,0.4806,43101,Other groups
+Quartiles,Q2,2,25-34,0.4079,91696,Other groups
+Quartiles,Q2,2,35-44,0.3991,84061,Other groups
+Quartiles,Q2,2,45-54,0.4207,85119,Other groups
+Quartiles,Q2,2,55-64,0.4306,63445,Other groups
+Quartiles,Q3,3,20-24,0.4793,29599,Other groups
+Quartiles,Q3,3,25-34,0.4652,94138,Other groups
+Quartiles,Q3,3,35-44,0.4743,97391,Other groups
+Quartiles,Q3,3,45-54,0.5026,102356,Other groups
+Quartiles,Q3,3,55-64,0.517,75952,Other groups
+Quartiles,Q4,4,20-24,0.5511,24217,Greediest group
+Quartiles,Q4,4,25-34,0.5447,122712,Greediest group
+Quartiles,Q4,4,35-44,0.5165,134813,Greediest group
+Quartiles,Q4,4,45-54,0.5155,134032,Greediest group
+Quartiles,Q4,4,55-64,0.5094,97231,Greediest group
