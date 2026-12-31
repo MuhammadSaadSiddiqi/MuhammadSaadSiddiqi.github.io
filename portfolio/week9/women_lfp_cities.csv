@@ -1,0 +1,1457 @@
+city,country,year,rate,conf,active,women
+Barnsley,England,2012,74.8,6.0,19900,26600
+Barnsley,England,2013,72.2,6.1,21100,29300
+Barnsley,England,2014,74.1,5.9,20800,28100
+Barnsley,England,2015,75.0,5.7,23300,31100
+Barnsley,England,2016,71.3,6.9,19700,27600
+Barnsley,England,2017,73.0,6.9,21800,29900
+Barnsley,England,2018,69.3,7.1,21300,30800
+Barnsley,England,2019,72.8,6.4,22400,30800
+Barnsley,England,2020,67.8,9.0,19100,28200
+Barnsley,England,2021,64.2,8.9,16900,26400
+Barnsley,England,2022,67.4,9.5,16900,25100
+Barnsley,England,2023,69.1,9.7,21100,30600
+Barnsley,England,2024,71.5,9.0,22400,31300
+Basildon,England,2012,77.2,9.5,30000,38800
+Basildon,England,2013,70.7,10.8,27600,39000
+Basildon,England,2014,73.1,10.2,25200,34600
+Basildon,England,2015,67.7,11.2,24300,35900
+Basildon,England,2016,75.2,9.8,27400,36400
+Basildon,England,2017,70.4,11.4,25400,36100
+Basildon,England,2018,71.9,10.4,26900,37400
+Basildon,England,2019,77.9,9.8,25100,32300
+Basildon,England,2020,69.7,11.5,26600,38200
+Basildon,England,2021,79.7,10.3,29700,37200
+Basildon,England,2022,88.5,7.9,34300,38800
+Basildon,England,2023,73.9,14.2,29500,39900
+Basildon,England,2024,74.4,13.5,31900,42800
+Basingstoke,England,2012,81.7,7.7,28000,34200
+Basingstoke,England,2013,76.4,8.6,25800,33800
+Basingstoke,England,2014,80.9,8.0,30000,37100
+Basingstoke,England,2015,80.6,8.6,26800,33300
+Basingstoke,England,2016,79.0,9.4,25700,32600
+Basingstoke,England,2017,81.4,10.2,27000,33100
+Basingstoke,England,2018,90.2,7.5,28700,31900
+Basingstoke,England,2019,91.1,6.6,31000,34000
+Basingstoke,England,2020,81.3,9.9,26400,32500
+Basingstoke,England,2021,78.5,9.2,30200,38400
+Basingstoke,England,2022,82.8,8.9,30700,37100
+Basingstoke,England,2023,77.2,10.9,31500,40800
+Basingstoke,England,2024,82.1,9.5,30800,37500
+Bath,England,2012,76.5,5.0,23600,30900
+Bath,England,2013,67.7,5.3,20500,30200
+Bath,England,2014,73.0,4.7,23600,32400
+Bath,England,2015,73.2,4.8,22200,30300
+Bath,England,2016,72.5,5.0,24600,34000
+Bath,England,2017,72.5,5.1,25300,34800
+Bath,England,2018,79.0,5.2,24200,30700
+Bath,England,2019,71.8,5.6,24700,34400
+Bath,England,2020,80.6,5.9,23500,29200
+Bath,England,2021,76.9,6.6,25100,32600
+Bath,England,2022,74.7,7.7,25800,34500
+Bath,England,2023,75.3,7.8,26000,34500
+Bath,England,2024,84.9,6.6,30300,35700
+Bedford,England,2012,80.3,8.7,23100,28700
+Bedford,England,2013,81.6,7.8,24000,29400
+Bedford,England,2014,74.1,9.5,18500,25000
+Bedford,England,2015,70.1,10.4,17100,24400
+Bedford,England,2016,63.0,12.1,14100,22400
+Bedford,England,2017,85.7,7.8,25300,29500
+Bedford,England,2018,83.3,8.3,23400,28100
+Bedford,England,2019,78.6,8.1,25300,32200
+Bedford,England,2020,87.0,7.5,26600,30600
+Bedford,England,2021,68.8,12.2,16800,24500
+Bedford,England,2022,69.5,11.4,19500,28000
+Bedford,England,2023,86.0,9.5,22900,26600
+Bedford,England,2024,72.1,11.4,20100,27800
+Birkenhead,England,2012,68.5,7.1,21800,31900
+Birkenhead,England,2013,68.3,7.4,20600,30100
+Birkenhead,England,2014,63.3,8.8,17100,27000
+Birkenhead,England,2015,63.8,8.8,16800,26400
+Birkenhead,England,2016,64.1,8.5,17800,27800
+Birkenhead,England,2017,72.5,8.6,17600,24200
+Birkenhead,England,2018,64.9,9.4,16000,24700
+Birkenhead,England,2019,75.9,8.0,18300,24200
+Birkenhead,England,2020,63.4,10.5,15400,24300
+Birkenhead,England,2021,69.4,10.8,19800,28600
+Birkenhead,England,2022,67.4,14.5,16000,23700
+Birkenhead,England,2023,86.1,15.2,16800,19500
+Birkenhead,England,2024,74.0,11.0,22100,29800
+Birmingham,England,2012,58.5,3.0,208800,357200
+Birmingham,England,2013,61.4,3.3,213600,347800
+Birmingham,England,2014,62.5,3.2,226900,363300
+Birmingham,England,2015,59.9,3.3,218500,364900
+Birmingham,England,2016,58.9,3.1,216200,367000
+Birmingham,England,2017,62.1,3.2,225400,363000
+Birmingham,England,2018,62.5,3.2,227300,363400
+Birmingham,England,2019,62.3,3.3,226200,362900
+Birmingham,England,2020,65.2,3.9,245700,376900
+Birmingham,England,2021,66.8,3.8,248900,372700
+Birmingham,England,2022,66.4,3.8,252400,380100
+Birmingham,England,2023,65.6,4.5,248300,378400
+Birmingham,England,2024,64.3,4.0,239000,371800
+Blackburn,England,2012,58.7,4.9,19900,34000
+Blackburn,England,2013,60.7,4.9,22000,36200
+Blackburn,England,2014,59.6,4.8,21400,35800
+Blackburn,England,2015,60.8,4.6,22200,36500
+Blackburn,England,2016,57.7,4.9,20000,34700
+Blackburn,England,2017,60.6,4.7,22800,37600
+Blackburn,England,2018,60.5,4.5,23000,38100
+Blackburn,England,2019,63.4,4.6,22900,36100
+Blackburn,England,2020,58.1,6.3,20100,34600
+Blackburn,England,2021,60.1,6.8,21600,35900
+Blackburn,England,2022,57.8,8.3,21200,36800
+Blackburn,England,2023,57.6,9.0,21400,37100
+Blackburn,England,2024,64.1,7.2,22800,35600
+Blackpool,England,2012,70.1,3.8,29800,42500
+Blackpool,England,2013,71.1,4.0,30600,43100
+Blackpool,England,2014,69.9,4.3,30500,43600
+Blackpool,England,2015,73.3,4.1,32900,44900
+Blackpool,England,2016,70.8,4.1,29100,41100
+Blackpool,England,2017,74.7,3.9,31700,42400
+Blackpool,England,2018,75.3,3.8,32100,42600
+Blackpool,England,2019,76.4,3.6,32500,42600
+Blackpool,England,2020,75.2,4.7,31200,41400
+Blackpool,England,2021,76.1,5.0,31600,41500
+Blackpool,England,2022,73.5,5.3,32200,43900
+Blackpool,England,2023,62.8,7.1,26400,42000
+Blackpool,England,2024,62.9,6.2,28800,45800
+Bolton,England,2012,62.2,5.5,30900,49800
+Bolton,England,2013,63.1,5.2,31600,50100
+Bolton,England,2014,62.4,5.4,33200,53200
+Bolton,England,2015,66.3,5.5,33300,50200
+Bolton,England,2016,66.6,5.6,36900,55400
+Bolton,England,2017,63.6,6.0,34200,53800
+Bolton,England,2018,66.1,5.5,36800,55600
+Bolton,England,2019,64.8,5.5,37200,57400
+Bolton,England,2020,63.1,7.5,33300,52700
+Bolton,England,2021,59.3,8.2,31000,52300
+Bolton,England,2022,68.7,8.3,33200,48300
+Bolton,England,2023,48.6,11.7,25400,52300
+Bolton,England,2024,71.2,11.3,28900,40600
+Bournemouth,England,2012,69.0,3.9,42100,60900
+Bournemouth,England,2013,72.8,3.8,44400,61000
+Bournemouth,England,2014,70.6,4.0,43200,61300
+Bournemouth,England,2015,68.8,4.2,42800,62100
+Bournemouth,England,2016,74.3,4.3,46000,61900
+Bournemouth,England,2017,73.5,4.0,45900,62400
+Bournemouth,England,2018,73.3,4.0,46400,63300
+Bournemouth,England,2019,80.7,3.9,51200,63400
+Bournemouth,England,2020,77.0,5.4,45600,59200
+Bournemouth,England,2021,76.2,5.6,44900,58900
+Bournemouth,England,2022,77.4,5.6,49500,64000
+Bournemouth,England,2023,76.4,5.8,48600,63500
+Bournemouth,England,2024,69.9,6.2,44800,64200
+Bracknell,England,2012,77.5,4.2,20800,26800
+Bracknell,England,2013,81.1,3.9,21600,26600
+Bracknell,England,2014,79.1,3.9,21900,27700
+Bracknell,England,2015,81.2,3.7,22700,28000
+Bracknell,England,2016,79.4,4.1,21500,27000
+Bracknell,England,2017,80.0,4.2,22100,27700
+Bracknell,England,2018,82.7,4.1,22900,27700
+Bracknell,England,2019,85.0,3.9,24400,28700
+Bracknell,England,2020,79.0,5.3,20600,26100
+Bracknell,England,2021,74.8,5.6,19400,25900
+Bracknell,England,2022,75.7,6.0,19500,25800
+Bracknell,England,2023,77.5,5.9,21500,27800
+Bracknell,England,2024,82.7,5.6,23200,28100
+Bradford,England,2012,58.5,5.1,58600,100100
+Bradford,England,2013,57.7,5.5,55200,95700
+Bradford,England,2014,58.1,5.2,59100,101800
+Bradford,England,2015,58.9,5.2,61000,103600
+Bradford,England,2016,58.3,5.5,60000,103000
+Bradford,England,2017,58.7,5.7,57700,98300
+Bradford,England,2018,57.5,5.7,54900,95500
+Bradford,England,2019,61.2,5.6,62300,101800
+Bradford,England,2020,61.6,7.0,60800,98600
+Bradford,England,2021,65.9,7.3,68100,103300
+Bradford,England,2022,72.9,7.0,77000,105600
+Bradford,England,2023,65.0,8.9,69200,106400
+Bradford,England,2024,62.8,9.2,63900,101700
+Brighton and Hove,England,2012,75.7,3.9,62300,82200
+Brighton and Hove,England,2013,73.3,3.9,59400,81000
+Brighton and Hove,England,2014,75.0,3.8,62500,83300
+Brighton and Hove,England,2015,75.7,4.1,61700,81400
+Brighton and Hove,England,2016,76.6,4.0,64900,84700
+Brighton and Hove,England,2017,74.2,4.4,64900,87500
+Brighton and Hove,England,2018,76.3,4.4,68400,89700
+Brighton and Hove,England,2019,78.0,4.5,68100,87300
+Brighton and Hove,England,2020,79.8,4.9,72800,91200
+Brighton and Hove,England,2021,80.9,4.6,71900,88900
+Brighton and Hove,England,2022,77.2,5.9,67500,87400
+Brighton and Hove,England,2023,76.2,7.7,67800,89100
+Brighton and Hove,England,2024,78.3,6.8,71300,91000
+Bristol,England,2012,70.8,3.5,129600,182900
+Bristol,England,2013,70.9,3.5,129000,182000
+Bristol,England,2014,75.0,3.3,138000,184000
+Bristol,England,2015,75.4,3.4,137800,182700
+Bristol,England,2016,75.7,3.4,141900,187500
+Bristol,England,2017,77.3,3.2,146400,189500
+Bristol,England,2018,78.8,3.0,148800,188700
+Bristol,England,2019,78.3,3.1,150000,191600
+Bristol,England,2020,80.2,3.4,156900,195700
+Bristol,England,2021,79.7,3.3,156100,195700
+Bristol,England,2022,78.7,3.6,156400,198700
+Bristol,England,2023,76.1,4.3,151700,199400
+Bristol,England,2024,80.4,4.0,158400,196900
+Burnley,England,2012,73.5,12.9,19500,26500
+Burnley,England,2013,72.0,13.1,18800,26100
+Burnley,England,2014,62.4,12.2,15900,25500
+Burnley,England,2015,69.5,12.2,19700,28400
+Burnley,England,2016,71.1,11.9,16900,23800
+Burnley,England,2017,78.1,10.1,18900,24200
+Burnley,England,2018,74.4,10.4,19300,25900
+Burnley,England,2019,67.7,11.6,16600,24500
+Burnley,England,2020,64.3,13.6,16600,25700
+Burnley,England,2021,63.9,13.6,15100,23700
+Burnley,England,2022,71.7,16.4,19800,27700
+Burnley,England,2023,65.5,19.4,18100,27600
+Burnley,England,2024,77.5,15.2,18700,24200
+Burton upon Trent,England,2012,61.9,13.7,11400,18400
+Burton upon Trent,England,2013,77.4,10.7,19800,25600
+Burton upon Trent,England,2014,66.7,14.6,14200,21300
+Burton upon Trent,England,2015,79.2,11.9,16800,21200
+Burton upon Trent,England,2016,80.6,10.4,19300,24000
+Burton upon Trent,England,2017,82.7,10.1,20200,24400
+Burton upon Trent,England,2018,82.8,8.8,20400,24600
+Burton upon Trent,England,2019,79.1,11.6,16600,21000
+Burton upon Trent,England,2020,72.4,14.0,16000,22100
+Burton upon Trent,England,2021,85.5,11.1,20400,23900
+Burton upon Trent,England,2022,70.4,16.6,13700,19500
+Burton upon Trent,England,2023,72.7,20.6,14000,19200
+Burton upon Trent,England,2024,85.2,13.1,19500,22900
+Bury,England,2012,80.7,6.0,18400,22800
+Bury,England,2013,76.4,6.4,17200,22500
+Bury,England,2014,75.7,6.5,18300,24200
+Bury,England,2015,69.8,7.5,14900,21300
+Bury,England,2016,72.7,6.2,19100,26200
+Bury,England,2017,74.3,6.2,18600,25100
+Bury,England,2018,63.7,6.8,15300,24000
+Bury,England,2019,67.7,6.6,17600,26000
+Bury,England,2020,60.7,7.7,15400,25400
+Bury,England,2021,73.4,8.3,17100,23300
+Bury,England,2022,78.6,8.2,19100,24300
+Bury,England,2023,77.3,10.1,18200,23500
+Bury,England,2024,69.7,11.3,12900,18500
+Cambridge,England,2012,76.9,7.7,38000,49400
+Cambridge,England,2013,75.2,7.6,36700,48800
+Cambridge,England,2014,75.2,7.1,36400,48400
+Cambridge,England,2015,76.8,7.4,36800,47900
+Cambridge,England,2016,76.1,8.2,35800,47100
+Cambridge,England,2017,80.6,7.3,38300,47600
+Cambridge,England,2018,84.0,7.0,38700,46100
+Cambridge,England,2019,76.9,8.0,34200,44500
+Cambridge,England,2020,80.8,8.8,35900,44500
+Cambridge,England,2021,75.5,9.0,34200,45300
+Cambridge,England,2022,75.8,8.1,33800,44700
+Cambridge,England,2023,81.2,9.0,38700,47600
+Cambridge,England,2024,68.7,11.4,35700,52000
+Cardiff,Wales,2012,67.5,3.9,76900,113900
+Cardiff,Wales,2013,70.9,3.9,81700,115200
+Cardiff,Wales,2014,70.6,3.8,82700,117200
+Cardiff,Wales,2015,70.1,3.9,80300,114700
+Cardiff,Wales,2016,69.1,4.4,80600,116700
+Cardiff,Wales,2017,71.3,4.2,84400,118300
+Cardiff,Wales,2018,71.4,4.1,84300,118100
+Cardiff,Wales,2019,72.3,4.3,86100,119100
+Cardiff,Wales,2020,69.1,5.0,82000,118800
+Cardiff,Wales,2021,72.3,4.9,87600,121100
+Cardiff,Wales,2022,66.6,5.9,77900,117000
+Cardiff,Wales,2023,70.9,7.3,75400,106300
+Cardiff,Wales,2024,67.5,7.3,78500,116400
+Carlisle,England,2012,81.6,9.4,17700,21700
+Carlisle,England,2013,76.0,10.9,16200,21300
+Carlisle,England,2014,77.7,8.8,18000,23100
+Carlisle,England,2015,76.5,9.4,17500,22900
+Carlisle,England,2016,70.8,9.6,17900,25200
+Carlisle,England,2017,72.0,9.3,18800,26200
+Carlisle,England,2018,74.4,8.9,17400,23500
+Carlisle,England,2019,74.9,10.0,17700,23700
+Carlisle,England,2020,74.5,12.1,15500,20800
+Carlisle,England,2021,85.9,8.9,20200,23500
+Carlisle,England,2022,91.6,8.2,22200,24300
+Carlisle,England,2023,82.6,11.2,20600,24900
+Carlisle,England,2024,78.5,9.3,20900,26700
+Chatham,England,2012,65.0,8.0,14400,22200
+Chatham,England,2013,70.5,7.4,19800,28200
+Chatham,England,2014,70.4,6.8,19900,28200
+Chatham,England,2015,73.8,6.6,22100,29900
+Chatham,England,2016,69.9,8.0,18600,26600
+Chatham,England,2017,78.3,8.3,16700,21300
+Chatham,England,2018,69.7,9.5,16800,24200
+Chatham,England,2019,75.0,9.7,16700,22300
+Chatham,England,2020,76.3,9.6,20000,26200
+Chatham,England,2021,81.5,10.0,21100,26000
+Chatham,England,2022,72.6,11.8,20600,28400
+Chatham,England,2023,73.2,13.2,16000,21800
+Chatham,England,2024,78.6,11.8,16800,21300
+Chelmsford,England,2012,76.2,7.8,28200,37000
+Chelmsford,England,2013,76.7,8.2,26800,34900
+Chelmsford,England,2014,78.2,8.3,27600,35300
+Chelmsford,England,2015,78.8,8.3,29400,37300
+Chelmsford,England,2016,79.1,8.9,31600,39900
+Chelmsford,England,2017,82.4,7.7,33400,40500
+Chelmsford,England,2018,80.1,9.4,26400,33000
+Chelmsford,England,2019,81.3,9.5,29100,35800
+Chelmsford,England,2020,84.5,9.2,30600,36200
+Chelmsford,England,2021,85.4,8.2,34200,40100
+Chelmsford,England,2022,78.7,11.4,26000,33000
+Chelmsford,England,2023,86.9,12.5,33300,38300
+Chelmsford,England,2024,80.3,12.8,36200,45000
+Cheltenham,England,2012,74.2,8.2,26700,36000
+Cheltenham,England,2013,72.1,8.5,26600,36800
+Cheltenham,England,2014,73.0,8.6,27300,37500
+Cheltenham,England,2015,70.0,9.4,25000,35800
+Cheltenham,England,2016,78.3,8.2,27600,35300
+Cheltenham,England,2017,83.0,7.7,30400,36700
+Cheltenham,England,2018,74.2,8.6,27500,37100
+Cheltenham,England,2019,80.4,8.4,29600,36800
+Cheltenham,England,2020,78.1,8.7,28000,35900
+Cheltenham,England,2021,91.0,5.9,32800,36000
+Cheltenham,England,2022,84.6,7.8,32000,37800
+Cheltenham,England,2023,83.0,8.9,31100,37500
+Cheltenham,England,2024,81.4,9.3,32300,39700
+Chester,England,2012,74.2,11.0,18200,24600
+Chester,England,2013,74.6,9.8,20000,26800
+Chester,England,2014,71.1,9.4,19500,27400
+Chester,England,2015,79.2,8.9,22800,28800
+Chester,England,2016,66.7,9.7,19000,28500
+Chester,England,2017,66.0,10.1,17200,26000
+Chester,England,2018,62.3,12.3,16900,27100
+Chester,England,2019,71.5,11.7,17100,23900
+Chester,England,2020,79.0,11.0,19100,24200
+Chester,England,2021,81.1,9.7,24200,29800
+Chester,England,2022,77.9,11.9,20800,26700
+Chester,England,2023,76.7,15.7,23300,30400
+Chester,England,2024,90.3,9.5,25200,27900
+Chesterfield,England,2012,67.2,10.9,18400,27400
+Chesterfield,England,2013,70.8,10.6,19800,27900
+Chesterfield,England,2014,76.0,11.0,20500,27000
+Chesterfield,England,2015,69.9,11.1,19200,27400
+Chesterfield,England,2016,59.6,11.7,16300,27300
+Chesterfield,England,2017,67.4,10.9,17800,26300
+Chesterfield,England,2018,68.8,11.3,18600,27000
+Chesterfield,England,2019,72.4,11.3,18000,24900
+Chesterfield,England,2020,82.4,10.6,19300,23500
+Chesterfield,England,2021,77.2,9.5,22300,28900
+Chesterfield,England,2022,81.6,11.1,19300,23700
+Chesterfield,England,2023,73.2,18.9,20500,28000
+Chesterfield,England,2024,77.5,12.9,19300,24800
+Colchester,England,2012,70.0,9.3,28100,40100
+Colchester,England,2013,73.9,8.6,30900,41800
+Colchester,England,2014,68.6,9.9,28900,42200
+Colchester,England,2015,81.1,7.7,32200,39700
+Colchester,England,2016,76.0,8.5,28600,37600
+Colchester,England,2017,81.1,8.0,34300,42200
+Colchester,England,2018,77.7,7.5,35300,45400
+Colchester,England,2019,74.0,7.7,39000,52600
+Colchester,England,2020,67.8,10.4,31000,45600
+Colchester,England,2021,73.5,11.8,27500,37500
+Colchester,England,2022,73.8,11.8,32300,43700
+Colchester,England,2023,72.2,14.8,34600,47900
+Colchester,England,2024,83.8,9.8,37000,44200
+Coventry,England,2012,62.9,4.1,67800,107800
+Coventry,England,2013,62.6,4.3,67900,108500
+Coventry,England,2014,63.2,4.3,68600,108700
+Coventry,England,2015,61.0,4.2,67900,111300
+Coventry,England,2016,67.0,3.9,77300,115400
+Coventry,England,2017,70.0,4.3,82700,118100
+Coventry,England,2018,73.1,4.1,88300,120900
+Coventry,England,2019,71.8,4.0,87300,121500
+Coventry,England,2020,72.9,4.6,92900,127400
+Coventry,England,2021,71.6,4.8,93900,131100
+Coventry,England,2022,71.4,4.4,98800,138300
+Coventry,England,2023,70.7,5.6,89400,126400
+Coventry,England,2024,74.5,5.6,94000,126200
+Crawley,England,2012,74.8,8.6,28000,37400
+Crawley,England,2013,76.0,8.6,28200,37100
+Crawley,England,2014,78.7,8.0,28700,36500
+Crawley,England,2015,77.6,9.6,27800,35800
+Crawley,England,2016,74.7,11.1,26400,35400
+Crawley,England,2017,86.0,9.5,28800,33500
+Crawley,England,2018,70.5,12.2,25400,36000
+Crawley,England,2019,80.1,9.2,29100,36300
+Crawley,England,2020,76.4,13.0,25800,33700
+Crawley,England,2021,74.6,12.9,24900,33300
+Crawley,England,2022,73.9,11.0,27100,36700
+Crawley,England,2023,76.5,11.5,32100,41900
+Crawley,England,2024,77.8,11.8,31300,40200
+Darlington,England,2012,70.5,4.2,20500,29100
+Darlington,England,2013,75.3,3.9,21500,28600
+Darlington,England,2014,73.1,4.0,21300,29100
+Darlington,England,2015,73.4,3.8,21400,29200
+Darlington,England,2016,75.7,4.1,22100,29200
+Darlington,England,2017,73.8,4.2,21200,28700
+Darlington,England,2018,76.4,4.0,21200,27800
+Darlington,England,2019,76.1,4.1,21400,28100
+Darlington,England,2020,75.4,4.8,22000,29100
+Darlington,England,2021,80.5,4.6,23400,29100
+Darlington,England,2022,73.0,5.6,19100,26200
+Darlington,England,2023,82.4,5.8,22900,27900
+Darlington,England,2024,82.9,5.3,23400,28300
+Derby,England,2012,71.6,3.6,57700,80600
+Derby,England,2013,70.1,3.7,56300,80400
+Derby,England,2014,74.1,3.7,59300,80100
+Derby,England,2015,73.1,4.0,58500,80100
+Derby,England,2016,70.4,4.2,58100,82600
+Derby,England,2017,69.9,4.1,56600,81000
+Derby,England,2018,72.1,4.0,59600,82600
+Derby,England,2019,72.7,4.1,59000,81200
+Derby,England,2020,76.0,4.7,59900,78800
+Derby,England,2021,72.1,4.9,55900,77500
+Derby,England,2022,73.1,5.3,59600,81500
+Derby,England,2023,76.7,5.5,60800,79400
+Derby,England,2024,70.4,5.9,64200,91200
+Doncaster,England,2012,69.2,6.7,22700,32800
+Doncaster,England,2013,67.2,6.4,25900,38500
+Doncaster,England,2014,70.2,6.7,23600,33600
+Doncaster,England,2015,72.5,6.9,24400,33600
+Doncaster,England,2016,72.6,6.5,26700,36700
+Doncaster,England,2017,72.5,6.8,23600,32600
+Doncaster,England,2018,73.7,6.7,25600,34800
+Doncaster,England,2019,75.0,7.2,25700,34300
+Doncaster,England,2020,74.6,9.4,24600,33000
+Doncaster,England,2021,75.2,8.2,26100,34700
+Doncaster,England,2022,74.7,9.2,27100,36300
+Doncaster,England,2023,65.7,11.9,22500,34300
+Doncaster,England,2024,60.3,11.0,19100,31600
+Dudley,England,2012,55.5,9.0,11900,21500
+Dudley,England,2013,62.4,9.7,12100,19400
+Dudley,England,2014,62.8,8.7,14500,23100
+Dudley,England,2015,59.4,9.3,13300,22400
+Dudley,England,2016,56.3,9.5,14200,25200
+Dudley,England,2017,57.6,9.4,14900,25900
+Dudley,England,2018,60.4,9.0,15100,25100
+Dudley,England,2019,59.2,9.2,16400,27800
+Dudley,England,2020,62.7,11.4,17000,27100
+Dudley,England,2021,76.2,13.4,18900,24800
+Dudley,England,2022,69.8,17.0,11800,16800
+Dudley,England,2023,75.4,13.7,19100,25300
+Dudley,England,2024,65.7,12.9,17300,26300
+Eastbourne,England,2012,75.8,8.2,24300,32000
+Eastbourne,England,2013,79.1,8.2,26000,32800
+Eastbourne,England,2014,77.4,8.5,24400,31600
+Eastbourne,England,2015,69.8,9.0,22000,31500
+Eastbourne,England,2016,71.0,9.5,22700,31900
+Eastbourne,England,2017,68.6,9.9,22800,33300
+Eastbourne,England,2018,72.7,9.7,24300,33500
+Eastbourne,England,2019,70.7,10.3,22800,32300
+Eastbourne,England,2020,81.5,9.5,27700,34000
+Eastbourne,England,2021,72.7,10.1,25000,34300
+Eastbourne,England,2022,83.3,9.7,27000,32400
+Eastbourne,England,2023,74.8,12.5,26100,34900
+Eastbourne,England,2024,70.3,12.7,20900,29700
+Exeter,England,2012,74.3,9.0,29700,40000
+Exeter,England,2013,72.0,9.4,28300,39300
+Exeter,England,2014,85.8,7.7,32700,38100
+Exeter,England,2015,79.2,9.0,31400,39700
+Exeter,England,2016,72.3,10.1,28500,39500
+Exeter,England,2017,84.1,8.0,33600,40000
+Exeter,England,2018,72.2,9.0,29000,40200
+Exeter,England,2019,81.9,7.9,35100,42900
+Exeter,England,2020,81.6,9.2,34400,42200
+Exeter,England,2021,79.2,9.2,30700,38800
+Exeter,England,2022,71.8,10.0,26800,37300
+Exeter,England,2023,72.3,11.8,33100,45800
+Exeter,England,2024,79.7,9.0,32700,41000
+Gateshead,England,2012,69.8,5.5,24600,35200
+Gateshead,England,2013,69.8,5.2,27400,39200
+Gateshead,England,2014,72.1,5.0,28700,39800
+Gateshead,England,2015,77.0,5.0,28800,37400
+Gateshead,England,2016,75.7,5.3,26000,34400
+Gateshead,England,2017,73.5,5.5,27200,37000
+Gateshead,England,2018,69.4,5.7,25900,37300
+Gateshead,England,2019,70.5,5.6,30200,42900
+Gateshead,England,2020,75.1,6.5,28200,37600
+Gateshead,England,2021,72.9,6.5,32500,44500
+Gateshead,England,2022,71.5,7.5,27100,37900
+Gateshead,England,2023,84.9,6.5,34300,40400
+Gateshead,England,2024,81.2,6.9,31800,39200
+Gillingham,England,2012,71.3,6.0,24400,34200
+Gillingham,England,2013,70.7,6.4,24000,33900
+Gillingham,England,2014,72.2,6.1,22100,30600
+Gillingham,England,2015,65.1,6.3,22400,34400
+Gillingham,England,2016,74.0,6.4,25500,34500
+Gillingham,England,2017,77.7,6.6,25300,32500
+Gillingham,England,2018,82.8,6.3,27100,32800
+Gillingham,England,2019,84.3,6.1,32200,38200
+Gillingham,England,2020,73.2,8.8,25500,34800
+Gillingham,England,2021,73.5,9.7,25200,34200
+Gillingham,England,2022,74.8,10.9,19800,26500
+Gillingham,England,2023,70.9,11.2,21700,30600
+Gillingham,England,2024,82.3,7.4,36800,44700
+Gloucester,England,2012,80.6,6.9,36900,45700
+Gloucester,England,2013,73.4,7.8,33000,45000
+Gloucester,England,2014,75.8,8.0,33600,44400
+Gloucester,England,2015,79.6,7.0,34700,43600
+Gloucester,England,2016,82.6,6.7,38600,46700
+Gloucester,England,2017,74.5,7.5,34800,46700
+Gloucester,England,2018,77.9,7.7,36600,46900
+Gloucester,England,2019,84.9,6.5,39400,46400
+Gloucester,England,2020,82.9,7.7,40800,49200
+Gloucester,England,2021,79.0,8.1,34600,43800
+Gloucester,England,2022,78.7,7.8,36100,45900
+Gloucester,England,2023,83.1,8.9,35900,43200
+Gloucester,England,2024,79.1,9.8,36000,45500
+Grimsby,England,2012,64.4,5.3,18500,28700
+Grimsby,England,2013,69.8,5.0,20500,29400
+Grimsby,England,2014,67.0,5.4,18500,27600
+Grimsby,England,2015,69.3,5.0,19100,27500
+Grimsby,England,2016,70.5,5.4,18600,26400
+Grimsby,England,2017,62.8,5.8,16100,25700
+Grimsby,England,2018,72.0,5.8,18200,25300
+Grimsby,England,2019,71.4,5.5,20300,28400
+Grimsby,England,2020,70.5,6.7,19600,27800
+Grimsby,England,2021,67.5,7.4,18700,27800
+Grimsby,England,2022,66.8,7.5,20700,31000
+Grimsby,England,2023,72.8,10.3,18100,24900
+Grimsby,England,2024,70.1,8.3,18200,26000
+Guildford,England,2012,74.6,10.3,19900,26700
+Guildford,England,2013,66.5,11.6,16000,24000
+Guildford,England,2014,75.7,10.8,20800,27500
+Guildford,England,2015,73.9,11.8,20200,27400
+Guildford,England,2016,75.4,11.6,21600,28600
+Guildford,England,2017,68.8,14.2,17900,26000
+Guildford,England,2018,66.2,15.7,17100,25800
+Guildford,England,2019,72.5,12.3,22800,31400
+Guildford,England,2020,75.0,13.9,20100,26800
+Guildford,England,2021,83.5,11.5,22500,27000
+Guildford,England,2022,79.3,16.5,18700,23600
+Guildford,England,2023,84.0,14.1,27700,33000
+Guildford,England,2024,75.3,16.6,23100,30600
+Halifax,England,2012,70.9,6.1,19800,27900
+Halifax,England,2013,69.1,6.3,18700,27100
+Halifax,England,2014,71.7,6.0,19800,27600
+Halifax,England,2015,72.6,6.2,18900,26000
+Halifax,England,2016,69.4,7.1,17300,25000
+Halifax,England,2017,69.0,6.6,19500,28300
+Halifax,England,2018,67.9,6.9,18200,26700
+Halifax,England,2019,64.2,6.8,17000,26500
+Halifax,England,2020,69.8,8.1,18500,26500
+Halifax,England,2021,76.0,8.6,16900,22200
+Halifax,England,2022,69.9,9.5,18400,26400
+Halifax,England,2023,74.6,13.3,17000,22700
+Halifax,England,2024,60.4,11.4,17200,28600
+Harlow,England,2012,76.1,11.1,20300,26700
+Harlow,England,2013,74.7,11.3,20400,27400
+Harlow,England,2014,69.6,11.7,18400,26500
+Harlow,England,2015,67.4,12.7,18300,27100
+Harlow,England,2016,81.0,9.3,23200,28700
+Harlow,England,2017,71.1,11.4,20300,28600
+Harlow,England,2018,75.7,11.2,20300,26800
+Harlow,England,2019,71.9,10.7,19300,26900
+Harlow,England,2020,69.6,15.2,17900,25800
+Harlow,England,2021,75.5,11.6,20700,27300
+Harlow,England,2022,83.8,13.0,26400,31500
+Harlow,England,2023,71.6,15.2,19500,27300
+Harlow,England,2024,76.8,19.0,19500,25400
+Harrogate,England,2012,71.2,11.6,16000,22500
+Harrogate,England,2013,76.8,10.9,15700,20400
+Harrogate,England,2014,80.3,10.5,17700,22100
+Harrogate,England,2015,79.7,10.5,15500,19400
+Harrogate,England,2016,86.0,9.2,18500,21500
+Harrogate,England,2017,83.9,9.9,15800,18800
+Harrogate,England,2018,90.5,7.9,17700,19600
+Harrogate,England,2019,84.6,9.6,17200,20400
+Harrogate,England,2020,82.1,11.2,16900,20600
+Harrogate,England,2021,75.3,10.6,17300,23000
+Harrogate,England,2022,89.2,10.9,13500,15100
+Harrogate,England,2023,81.2,12.6,18300,22500
+Harrogate,England,2024,74.6,11.6,21500,28900
+Hartlepool,England,2012,65.1,3.9,19200,29500
+Hartlepool,England,2013,68.6,3.7,19800,28800
+Hartlepool,England,2014,67.2,3.6,19400,28800
+Hartlepool,England,2015,64.7,3.7,18500,28600
+Hartlepool,England,2016,65.0,4.3,18200,28000
+Hartlepool,England,2017,64.3,4.2,18100,28100
+Hartlepool,England,2018,65.8,4.4,19000,28900
+Hartlepool,England,2019,70.5,4.4,19300,27300
+Hartlepool,England,2020,68.8,5.0,17700,25800
+Hartlepool,England,2021,70.4,4.8,19300,27400
+Hartlepool,England,2022,68.8,5.5,19900,28900
+Hartlepool,England,2023,71.1,6.9,19000,26700
+Hartlepool,England,2024,65.3,6.9,17900,27500
+Hastings,England,2012,70.6,9.9,20500,29100
+Hastings,England,2013,70.9,9.8,20600,29100
+Hastings,England,2014,77.4,8.9,22900,29700
+Hastings,England,2015,63.9,10.6,18600,29200
+Hastings,England,2016,64.4,11.6,19200,29900
+Hastings,England,2017,59.2,11.6,18100,30600
+Hastings,England,2018,68.2,11.9,21900,32100
+Hastings,England,2019,79.5,11.8,23100,29100
+Hastings,England,2020,74.7,11.8,21500,28800
+Hastings,England,2021,75.9,10.7,22100,29100
+Hastings,England,2022,79.9,11.0,22100,27600
+Hastings,England,2023,79.7,13.0,24400,30600
+Hastings,England,2024,75.4,11.4,24000,31800
+Hemel Hempstead,England,2012,76.8,8.7,25700,33400
+Hemel Hempstead,England,2013,80.8,8.4,25400,31400
+Hemel Hempstead,England,2014,76.7,9.2,23100,30100
+Hemel Hempstead,England,2015,77.9,8.9,26800,34400
+Hemel Hempstead,England,2016,85.7,9.0,25000,29100
+Hemel Hempstead,England,2017,79.8,9.3,26500,33200
+Hemel Hempstead,England,2018,66.0,11.0,20400,31000
+Hemel Hempstead,England,2019,74.5,11.3,22900,30800
+Hemel Hempstead,England,2020,81.5,9.8,29800,36600
+Hemel Hempstead,England,2021,77.6,10.8,25500,32900
+Hemel Hempstead,England,2022,79.4,10.9,27600,34700
+Hemel Hempstead,England,2023,74.1,13.8,33500,45300
+Hemel Hempstead,England,2024,82.2,18.7,22700,27600
+High Wycombe,England,2012,76.4,7.7,27200,35600
+High Wycombe,England,2013,79.0,7.2,28500,36000
+High Wycombe,England,2014,72.7,8.2,25000,34400
+High Wycombe,England,2015,81.7,6.6,29300,35900
+High Wycombe,England,2016,80.2,7.8,27200,33900
+High Wycombe,England,2017,81.0,7.4,27300,33600
+High Wycombe,England,2018,79.5,7.8,26200,33000
+High Wycombe,England,2019,84.0,7.9,26500,31600
+High Wycombe,England,2020,77.3,10.1,26000,33600
+High Wycombe,England,2021,74.9,8.8,28400,37900
+High Wycombe,England,2022,86.6,9.0,29700,34300
+High Wycombe,England,2023,75.0,11.9,23300,31100
+High Wycombe,England,2024,79.3,8.7,29700,37400
+Huddersfield,England,2012,65.2,6.7,33900,51900
+Huddersfield,England,2013,67.5,6.6,37000,54800
+Huddersfield,England,2014,69.4,6.4,35800,51500
+Huddersfield,England,2015,71.2,6.3,38600,54300
+Huddersfield,England,2016,65.9,7.2,31900,48500
+Huddersfield,England,2017,65.5,7.3,31400,48000
+Huddersfield,England,2018,70.0,6.7,35500,50700
+Huddersfield,England,2019,71.0,6.3,39900,56100
+Huddersfield,England,2020,69.0,7.2,41600,60400
+Huddersfield,England,2021,69.9,7.5,40800,58300
+Huddersfield,England,2022,72.3,7.9,45000,62300
+Huddersfield,England,2023,75.6,8.4,50600,66900
+Huddersfield,England,2024,76.4,7.6,41400,54200
+Ipswich,England,2012,78.3,6.8,36000,46100
+Ipswich,England,2013,77.7,6.8,37300,48000
+Ipswich,England,2014,72.5,7.0,34500,47600
+Ipswich,England,2015,77.7,6.7,35000,45000
+Ipswich,England,2016,77.1,7.1,34500,44700
+Ipswich,England,2017,75.5,6.8,35100,46400
+Ipswich,England,2018,74.8,7.4,33700,45000
+Ipswich,England,2019,66.5,8.6,30700,46100
+Ipswich,England,2020,71.2,9.3,32800,46100
+Ipswich,England,2021,83.5,8.4,36200,43400
+Ipswich,England,2022,79.4,9.5,39100,49200
+Ipswich,England,2023,85.7,9.6,40300,47000
+Ipswich,England,2024,75.7,13.0,32600,43000
+Kingston upon Hull,England,2012,67.1,3.7,62300,92800
+Kingston upon Hull,England,2013,66.7,3.7,62600,93900
+Kingston upon Hull,England,2014,67.9,3.8,60300,88800
+Kingston upon Hull,England,2015,68.2,4.0,60700,88900
+Kingston upon Hull,England,2016,68.4,4.2,63000,92200
+Kingston upon Hull,England,2017,69.8,4.2,62700,89700
+Kingston upon Hull,England,2018,77.0,3.9,69700,90600
+Kingston upon Hull,England,2019,73.2,4.3,65800,89900
+Kingston upon Hull,England,2020,76.0,4.9,67800,89200
+Kingston upon Hull,England,2021,74.6,5.0,67700,90800
+Kingston upon Hull,England,2022,74.4,5.3,67600,90900
+Kingston upon Hull,England,2023,71.7,6.7,67300,93900
+Kingston upon Hull,England,2024,72.9,5.9,68400,93900
+Leeds,England,2012,63.2,4.5,102400,162000
+Leeds,England,2013,64.8,4.6,105300,162500
+Leeds,England,2014,67.2,4.4,111100,165200
+Leeds,England,2015,72.1,4.3,117200,162700
+Leeds,England,2016,69.1,4.5,117300,169700
+Leeds,England,2017,71.5,4.5,119200,166800
+Leeds,England,2018,71.1,4.6,119700,168200
+Leeds,England,2019,70.2,4.6,119000,169500
+Leeds,England,2020,79.9,4.6,128400,160700
+Leeds,England,2021,68.8,5.6,116400,169300
+Leeds,England,2022,69.1,6.0,110300,159500
+Leeds,England,2023,70.5,6.7,126300,179200
+Leeds,England,2024,65.5,6.3,113900,173900
+Leicester,England,2012,67.0,3.6,85700,127900
+Leicester,England,2013,68.7,3.5,87600,127500
+Leicester,England,2014,64.5,3.6,83900,130000
+Leicester,England,2015,62.7,3.8,83900,133800
+Leicester,England,2016,63.6,3.9,82000,129000
+Leicester,England,2017,64.8,4.1,83700,129000
+Leicester,England,2018,65.2,4.3,86000,131900
+Leicester,England,2019,69.7,4.5,93000,133300
+Leicester,England,2020,70.4,5.1,99900,142000
+Leicester,England,2021,63.3,5.3,92600,146200
+Leicester,England,2022,67.0,4.8,95700,142700
+Leicester,England,2023,69.8,5.7,92600,132700
+Leicester,England,2024,66.0,6.0,85300,129200
+Lincoln,England,2012,68.5,9.4,24300,35400
+Lincoln,England,2013,73.1,9.6,23800,32600
+Lincoln,England,2014,74.6,9.6,24700,33100
+Lincoln,England,2015,64.9,11.2,23200,35800
+Lincoln,England,2016,61.3,11.0,22300,36400
+Lincoln,England,2017,67.6,10.6,23700,35100
+Lincoln,England,2018,66.5,10.4,22200,33400
+Lincoln,England,2019,73.9,9.6,26000,35100
+Lincoln,England,2020,68.5,10.7,24200,35300
+Lincoln,England,2021,76.6,10.0,26900,35200
+Lincoln,England,2022,75.0,10.7,27600,36800
+Lincoln,England,2023,65.3,15.8,26700,40900
+Lincoln,England,2024,74.1,11.3,26200,35300
+Liverpool,England,2012,64.2,3.0,122200,190400
+Liverpool,England,2013,66.1,3.0,125500,189900
+Liverpool,England,2014,65.6,3.2,123100,187500
+Liverpool,England,2015,60.2,3.3,113200,187900
+Liverpool,England,2016,66.4,3.2,127700,192400
+Liverpool,England,2017,65.6,3.3,127900,194800
+Liverpool,England,2018,68.0,3.4,130700,192200
+Liverpool,England,2019,67.3,3.4,130000,193100
+Liverpool,England,2020,71.5,3.8,141100,197400
+Liverpool,England,2021,76.3,4.2,142500,186900
+Liverpool,England,2022,67.9,5.2,126500,186300
+Liverpool,England,2023,66.3,5.8,128800,194300
+Liverpool,England,2024,69.1,4.9,139600,202200
+London,England,2012,67.5,0.9,1912700,2833400
+London,England,2013,68.9,0.9,1969200,2857900
+London,England,2014,69.2,0.9,1993900,2882500
+London,England,2015,70.9,0.9,2068500,2917400
+London,England,2016,71.5,1.0,2101000,2937300
+London,England,2017,71.9,1.0,2113400,2940900
+London,England,2018,71.8,1.0,2134600,2974000
+London,England,2019,72.1,1.1,2156900,2992400
+London,England,2020,76.1,1.2,2289100,3009800
+London,England,2021,75.6,1.2,2279200,3016000
+London,England,2022,75.4,1.3,2285000,3029400
+London,England,2023,74.3,1.6,2264100,3047200
+London,England,2024,74.9,1.4,2284300,3047800
+Luton,England,2012,66.3,4.0,46400,70000
+Luton,England,2013,68.9,3.9,45700,66400
+Luton,England,2014,63.9,4.0,43900,68700
+Luton,England,2015,63.0,3.7,44200,70100
+Luton,England,2016,64.1,4.0,44000,68700
+Luton,England,2017,69.3,3.7,46200,66700
+Luton,England,2018,66.8,3.9,45900,68700
+Luton,England,2019,66.8,3.7,46600,69800
+Luton,England,2020,68.4,4.9,51000,74500
+Luton,England,2021,71.8,5.6,54900,76500
+Luton,England,2022,66.3,5.9,48700,73400
+Luton,England,2023,65.3,5.8,51200,78400
+Luton,England,2024,62.0,7.5,41500,67000
+Maidstone,England,2012,79.2,9.1,26200,33100
+Maidstone,England,2013,81.4,8.2,29500,36300
+Maidstone,England,2014,78.7,8.4,31000,39400
+Maidstone,England,2015,83.2,7.4,31500,37900
+Maidstone,England,2016,75.5,9.1,28000,37000
+Maidstone,England,2017,76.0,10.5,28600,37700
+Maidstone,England,2018,81.4,10.7,30200,37100
+Maidstone,England,2019,74.6,12.3,26700,35800
+Maidstone,England,2020,80.9,12.5,33400,41200
+Maidstone,England,2021,89.1,9.0,32900,36900
+Maidstone,England,2022,80.5,11.6,27500,34100
+Maidstone,England,2023,75.2,16.0,25200,33600
+Maidstone,England,2024,76.9,11.7,25600,33300
+Manchester,England,2012,63.9,3.4,112400,176000
+Manchester,England,2013,62.9,3.4,111000,176400
+Manchester,England,2014,63.6,3.4,112200,176500
+Manchester,England,2015,65.0,3.4,117900,181400
+Manchester,England,2016,66.1,3.5,119000,180100
+Manchester,England,2017,68.6,3.6,124800,182000
+Manchester,England,2018,66.9,3.8,123500,184800
+Manchester,England,2019,63.6,4.1,114200,179400
+Manchester,England,2020,71.7,4.7,134800,188100
+Manchester,England,2021,72.9,4.8,131700,180600
+Manchester,England,2022,70.0,5.3,127100,181700
+Manchester,England,2023,68.2,6.6,129900,190500
+Manchester,England,2024,68.1,5.8,129600,190200
+Mansfield,England,2012,59.3,11.8,15200,25600
+Mansfield,England,2013,67.1,12.7,18400,27500
+Mansfield,England,2014,91.1,7.6,23200,25400
+Mansfield,England,2015,83.6,9.8,20800,24800
+Mansfield,England,2016,71.7,10.8,18600,25900
+Mansfield,England,2017,65.4,13.7,14500,22200
+Mansfield,England,2018,79.5,12.5,16700,21000
+Mansfield,England,2019,77.3,11.2,18500,24000
+Mansfield,England,2020,72.3,14.6,15400,21300
+Mansfield,England,2021,70.2,14.3,15500,22000
+Mansfield,England,2022,72.6,13.3,21500,29500
+Mansfield,England,2023,68.4,19.4,21400,31300
+Mansfield,England,2024,76.3,12.4,20300,26600
+Middlesbrough,England,2012,63.6,3.4,36200,56900
+Middlesbrough,England,2013,62.8,3.5,34700,55200
+Middlesbrough,England,2014,64.0,3.4,35900,56100
+Middlesbrough,England,2015,66.1,3.5,36900,55800
+Middlesbrough,England,2016,66.2,3.7,36700,55500
+Middlesbrough,England,2017,66.3,3.7,35900,54100
+Middlesbrough,England,2018,64.1,3.6,35700,55700
+Middlesbrough,England,2019,62.8,3.8,35200,56100
+Middlesbrough,England,2020,65.0,4.6,36000,55500
+Middlesbrough,England,2021,64.5,5.2,33400,51800
+Middlesbrough,England,2022,63.1,5.2,35900,56900
+Middlesbrough,England,2023,65.1,6.1,31700,48700
+Middlesbrough,England,2024,70.1,4.9,36000,51400
+Milton Keynes,England,2012,76.0,4.2,43600,57300
+Milton Keynes,England,2013,73.2,4.2,43700,59800
+Milton Keynes,England,2014,72.9,4.3,44900,61600
+Milton Keynes,England,2015,74.9,4.5,44800,59700
+Milton Keynes,England,2016,70.2,5.0,40900,58200
+Milton Keynes,England,2017,74.1,4.5,44500,60100
+Milton Keynes,England,2018,71.6,4.8,45100,63000
+Milton Keynes,England,2019,71.9,5.0,42300,58900
+Milton Keynes,England,2020,79.6,5.2,44900,56300
+Milton Keynes,England,2021,78.6,5.4,45700,58200
+Milton Keynes,England,2022,78.0,5.8,45600,58400
+Milton Keynes,England,2023,70.6,7.2,39200,55600
+Milton Keynes,England,2024,78.1,6.1,44500,57000
+Newcastle upon Tyne,England,2012,63.2,4.1,57100,90300
+Newcastle upon Tyne,England,2013,64.3,4.0,57700,89700
+Newcastle upon Tyne,England,2014,68.3,3.8,62000,90900
+Newcastle upon Tyne,England,2015,67.4,4.0,62100,92100
+Newcastle upon Tyne,England,2016,65.4,4.8,59600,91200
+Newcastle upon Tyne,England,2017,67.4,4.6,63200,93700
+Newcastle upon Tyne,England,2018,69.1,4.8,62200,90000
+Newcastle upon Tyne,England,2019,71.6,4.7,64100,89400
+Newcastle upon Tyne,England,2020,71.7,5.5,62400,87100
+Newcastle upon Tyne,England,2021,70.2,5.6,63900,91000
+Newcastle upon Tyne,England,2022,67.3,5.7,62200,92500
+Newcastle upon Tyne,England,2023,75.4,6.4,72700,96400
+Newcastle upon Tyne,England,2024,68.3,6.2,63000,92200
+Newcastle-under-Lyme,England,2012,76.4,12.3,17400,22800
+Newcastle-under-Lyme,England,2013,75.9,11.0,20500,27000
+Newcastle-under-Lyme,England,2014,59.4,12.7,14900,25100
+Newcastle-under-Lyme,England,2015,62.1,13.7,14400,23100
+Newcastle-under-Lyme,England,2016,79.2,12.6,19900,25200
+Newcastle-under-Lyme,England,2017,67.9,13.3,16900,24800
+Newcastle-under-Lyme,England,2018,65.4,15.8,14700,22400
+Newcastle-under-Lyme,England,2019,67.8,14.9,15300,22600
+Newcastle-under-Lyme,England,2020,78.8,12.5,18400,23400
+Newcastle-under-Lyme,England,2021,73.0,13.8,16800,23000
+Newcastle-under-Lyme,England,2022,78.2,16.9,16700,21300
+Newcastle-under-Lyme,England,2023,92.4,,18000,19500
+Newcastle-under-Lyme,England,2024,66.5,20.2,13200,19900
+Newport,Wales,2012,72.5,4.1,28800,39800
+Newport,Wales,2013,67.5,4.7,26400,39200
+Newport,Wales,2014,68.2,4.7,27500,40300
+Newport,Wales,2015,69.0,5.1,26900,39000
+Newport,Wales,2016,71.1,5.0,28000,39300
+Newport,Wales,2017,75.1,4.3,30700,40900
+Newport,Wales,2018,72.6,4.4,29100,40100
+Newport,Wales,2019,71.5,4.4,29200,40800
+Newport,Wales,2020,76.1,4.9,32600,42800
+Newport,Wales,2021,73.9,5.2,30300,41000
+Newport,Wales,2022,75.2,5.3,32200,42800
+Newport,Wales,2023,74.6,6.4,31300,42000
+Newport,Wales,2024,69.7,6.4,30500,43800
+Northampton,England,2012,72.2,6.4,52300,72400
+Northampton,England,2013,74.3,6.2,53000,71300
+Northampton,England,2014,75.5,6.0,54900,72700
+Northampton,England,2015,77.0,6.0,55000,71400
+Northampton,England,2016,79.8,6.2,57300,71800
+Northampton,England,2017,74.9,6.6,53200,71000
+Northampton,England,2018,79.1,6.2,57700,72900
+Northampton,England,2019,77.3,7.2,56100,72600
+Northampton,England,2020,80.0,6.7,55600,69500
+Northampton,England,2021,75.5,6.8,58900,78000
+Northampton,England,2022,77.7,7.2,60000,77200
+Northampton,England,2023,69.9,9.0,52700,75400
+Northampton,England,2024,80.6,7.6,62100,77000
+Norwich,England,2012,76.5,6.7,46200,60400
+Norwich,England,2013,72.8,6.7,45300,62300
+Norwich,England,2014,71.6,7.1,45100,63000
+Norwich,England,2015,76.0,6.4,48700,64000
+Norwich,England,2016,79.3,6.4,47800,60300
+Norwich,England,2017,76.0,7.3,47400,62400
+Norwich,England,2018,78.1,6.8,49700,63600
+Norwich,England,2019,78.5,7.0,52100,66400
+Norwich,England,2020,80.2,8.4,49400,61600
+Norwich,England,2021,80.3,7.8,46000,57300
+Norwich,England,2022,78.7,8.0,53100,67400
+Norwich,England,2023,84.2,8.3,53200,63200
+Norwich,England,2024,79.4,8.0,52500,66100
+Nottingham,England,2012,63.4,3.8,60700,95700
+Nottingham,England,2013,61.6,3.8,63000,102300
+Nottingham,England,2014,67.6,3.9,68000,100600
+Nottingham,England,2015,64.7,4.0,63500,98000
+Nottingham,England,2016,63.6,4.3,64400,101400
+Nottingham,England,2017,53.6,4.5,54600,101800
+Nottingham,England,2018,60.7,4.4,61600,101400
+Nottingham,England,2019,67.1,4.1,67600,100700
+Nottingham,England,2020,72.6,4.9,76100,104800
+Nottingham,England,2021,73.4,4.9,77800,106000
+Nottingham,England,2022,58.7,5.7,61800,105300
+Nottingham,England,2023,64.2,5.8,73800,114900
+Nottingham,England,2024,76.5,5.2,81200,106200
+Nuneaton,England,2012,74.0,12.2,16100,21700
+Nuneaton,England,2013,80.4,10.0,20200,25100
+Nuneaton,England,2014,70.0,11.4,17700,25300
+Nuneaton,England,2015,64.1,10.8,17800,27800
+Nuneaton,England,2016,57.3,12.1,16900,29500
+Nuneaton,England,2017,69.6,11.6,20200,29000
+Nuneaton,England,2018,76.4,11.0,19800,25900
+Nuneaton,England,2019,77.5,10.3,19200,24700
+Nuneaton,England,2020,73.8,10.8,20800,28200
+Nuneaton,England,2021,85.2,9.5,18700,22000
+Nuneaton,England,2022,71.5,12.4,15400,21600
+Nuneaton,England,2023,81.8,10.0,22300,27300
+Nuneaton,England,2024,76.3,10.4,31600,41400
+Oldham,England,2012,56.1,5.9,19800,35400
+Oldham,England,2013,58.5,6.1,19700,33700
+Oldham,England,2014,59.6,6.2,20800,34900
+Oldham,England,2015,55.5,6.5,18500,33300
+Oldham,England,2016,56.9,6.7,19200,33800
+Oldham,England,2017,58.0,6.4,20700,35600
+Oldham,England,2018,53.7,6.6,18900,35200
+Oldham,England,2019,58.4,6.3,21000,35900
+Oldham,England,2020,64.5,7.9,24300,37700
+Oldham,England,2021,53.4,8.5,21900,41000
+Oldham,England,2022,66.3,8.8,31200,47100
+Oldham,England,2023,76.7,9.6,24100,31500
+Oldham,England,2024,59.7,11.6,20000,33500
+Oxford,England,2012,70.6,8.2,41400,58600
+Oxford,England,2013,73.6,8.0,39200,53200
+Oxford,England,2014,76.9,8.3,39800,51800
+Oxford,England,2015,81.6,7.3,45000,55100
+Oxford,England,2016,73.0,8.0,39600,54200
+Oxford,England,2017,77.9,9.9,42300,54300
+Oxford,England,2018,76.5,10.3,40300,52700
+Oxford,England,2019,81.8,7.3,42100,51500
+Oxford,England,2020,70.5,9.1,43000,61000
+Oxford,England,2021,70.0,10.7,36400,52000
+Oxford,England,2022,77.4,10.3,42300,54700
+Oxford,England,2023,90.2,8.4,55600,61700
+Oxford,England,2024,82.8,9.4,44300,53500
+Peterborough,England,2012,66.6,4.6,34500,51700
+Peterborough,England,2013,74.9,4.1,40100,53500
+Peterborough,England,2014,72.0,4.2,38600,53600
+Peterborough,England,2015,70.9,4.2,38500,54300
+Peterborough,England,2016,73.8,4.2,40800,55200
+Peterborough,England,2017,70.3,4.7,37100,52800
+Peterborough,England,2018,72.9,4.7,37900,51900
+Peterborough,England,2019,73.6,4.7,36200,49200
+Peterborough,England,2020,71.7,5.7,35400,49500
+Peterborough,England,2021,69.6,6.6,35300,50700
+Peterborough,England,2022,73.3,6.6,35800,48700
+Peterborough,England,2023,81.0,7.1,41200,50900
+Peterborough,England,2024,70.4,7.0,35600,50600
+Plymouth,England,2012,73.4,3.6,60800,82800
+Plymouth,England,2013,74.9,3.5,62000,82800
+Plymouth,England,2014,71.7,3.5,59500,83000
+Plymouth,England,2015,73.6,3.4,61400,83400
+Plymouth,England,2016,71.2,3.8,60300,84700
+Plymouth,England,2017,73.9,3.8,61500,83300
+Plymouth,England,2018,74.4,3.8,61900,83200
+Plymouth,England,2019,72.5,4.1,60700,83600
+Plymouth,England,2020,74.1,4.6,63100,85200
+Plymouth,England,2021,73.2,5.1,66600,91000
+Plymouth,England,2022,70.0,5.9,61900,88400
+Plymouth,England,2023,74.4,6.2,57600,77400
+Plymouth,England,2024,76.0,5.1,63800,83900
+Poole,England,2012,71.7,3.9,35100,48900
+Poole,England,2013,75.6,3.9,36700,48600
+Poole,England,2014,74.8,3.9,35700,47700
+Poole,England,2015,77.1,4.0,36200,47000
+Poole,England,2016,74.2,4.3,35700,48100
+Poole,England,2017,72.9,4.4,33600,46000
+Poole,England,2018,75.9,4.3,34800,45800
+Poole,England,2019,80.5,4.4,36500,45300
+Poole,England,2020,83.3,4.7,37500,45100
+Poole,England,2021,77.7,5.6,32900,42400
+Poole,England,2022,82.7,5.1,38600,46700
+Poole,England,2023,79.3,5.8,35700,45000
+Poole,England,2024,77.6,6.1,34000,43800
+Portsmouth,England,2012,74.9,3.6,54700,73000
+Portsmouth,England,2013,73.9,3.7,53000,71700
+Portsmouth,England,2014,70.6,3.7,49800,70400
+Portsmouth,England,2015,70.9,4.0,49100,69200
+Portsmouth,England,2016,73.5,3.8,53000,72200
+Portsmouth,England,2017,73.5,3.9,53900,73400
+Portsmouth,England,2018,70.7,4.6,50500,71500
+Portsmouth,England,2019,69.7,4.4,50900,73000
+Portsmouth,England,2020,73.3,4.8,57700,78700
+Portsmouth,England,2021,74.8,5.0,59400,79500
+Portsmouth,England,2022,72.1,5.3,53700,74500
+Portsmouth,England,2023,76.6,6.3,54300,70900
+Portsmouth,England,2024,83.2,5.3,60300,72500
+Preston,England,2012,71.8,8.9,32400,45100
+Preston,England,2013,68.7,8.7,28100,40900
+Preston,England,2014,59.5,9.8,23800,40000
+Preston,England,2015,64.5,9.5,27500,42600
+Preston,England,2016,60.8,9.2,27100,44600
+Preston,England,2017,72.2,9.2,30100,41700
+Preston,England,2018,72.7,10.1,29100,40000
+Preston,England,2019,80.9,9.3,32800,40600
+Preston,England,2020,68.0,10.0,30200,44400
+Preston,England,2021,61.7,10.9,28000,45400
+Preston,England,2022,63.9,13.3,20800,32600
+Preston,England,2023,73.1,14.9,25600,35100
+Preston,England,2024,68.6,12.7,23600,34400
+Reading,England,2012,72.9,3.1,57500,78800
+Reading,England,2013,73.8,3.0,59600,80800
+Reading,England,2014,73.5,2.9,60800,82800
+Reading,England,2015,75.1,3.1,61500,81900
+Reading,England,2016,75.8,3.3,62600,82600
+Reading,England,2017,73.8,3.6,58700,79500
+Reading,England,2018,73.4,3.7,59300,80800
+Reading,England,2019,75.9,3.3,61200,80600
+Reading,England,2020,79.1,3.8,61000,77100
+Reading,England,2021,77.9,4.2,60700,77900
+Reading,England,2022,75.7,4.7,61300,81000
+Reading,England,2023,82.3,4.8,64900,78800
+Reading,England,2024,78.8,4.6,65200,82700
+Redditch,England,2012,80.4,8.6,20800,25900
+Redditch,England,2013,73.1,9.0,20600,28100
+Redditch,England,2014,67.7,9.9,18500,27300
+Redditch,England,2015,72.0,9.6,19700,27400
+Redditch,England,2016,68.5,10.2,17200,25100
+Redditch,England,2017,72.8,9.7,18400,25200
+Redditch,England,2018,86.8,7.6,21300,24500
+Redditch,England,2019,78.2,8.7,19600,25100
+Redditch,England,2020,82.0,9.3,23800,29100
+Redditch,England,2021,71.5,12.2,17100,23900
+Redditch,England,2022,72.2,11.3,19800,27400
+Redditch,England,2023,75.7,11.7,20000,26400
+Redditch,England,2024,79.1,12.9,19700,24900
+Rochdale,England,2012,59.7,5.5,21400,35900
+Rochdale,England,2013,58.9,5.5,20800,35300
+Rochdale,England,2014,63.4,5.5,21900,34500
+Rochdale,England,2015,56.5,5.7,19500,34500
+Rochdale,England,2016,58.4,5.6,21700,37200
+Rochdale,England,2017,62.4,5.7,22800,36500
+Rochdale,England,2018,63.9,5.6,23100,36100
+Rochdale,England,2019,65.4,5.6,24300,37200
+Rochdale,England,2020,65.4,7.1,24400,37300
+Rochdale,England,2021,62.1,8.0,22200,35800
+Rochdale,England,2022,54.4,8.8,21300,39200
+Rochdale,England,2023,61.2,11.4,19800,32400
+Rochdale,England,2024,63.9,9.0,21300,33400
+Rotherham,England,2012,63.8,5.7,24100,37800
+Rotherham,England,2013,65.4,6.3,22100,33800
+Rotherham,England,2014,72.6,6.1,25700,35400
+Rotherham,England,2015,71.5,6.3,23300,32600
+Rotherham,England,2016,60.4,6.9,22200,36700
+Rotherham,England,2017,67.5,6.8,22400,33200
+Rotherham,England,2018,68.4,6.8,22400,32700
+Rotherham,England,2019,70.0,7.0,24200,34600
+Rotherham,England,2020,74.2,8.5,22600,30500
+Rotherham,England,2021,68.9,9.1,19700,28600
+Rotherham,England,2022,71.3,10.4,18500,25900
+Rotherham,England,2023,66.1,12.0,19500,29500
+Rotherham,England,2024,68.9,10.3,20700,30100
+Salford,England,2012,67.4,7.0,16500,24500
+Salford,England,2013,64.8,7.2,15900,24500
+Salford,England,2014,68.3,6.7,19200,28000
+Salford,England,2015,66.7,7.1,19500,29200
+Salford,England,2016,67.7,7.1,20200,29800
+Salford,England,2017,68.2,7.2,21900,32200
+Salford,England,2018,73.5,6.8,22600,30700
+Salford,England,2019,71.3,7.2,21900,30700
+Salford,England,2020,73.9,8.7,21600,29200
+Salford,England,2021,75.9,10.4,21700,28600
+Salford,England,2022,71.9,11.1,25100,34900
+Salford,England,2023,75.0,12.5,21300,28400
+Salford,England,2024,74.0,11.9,27200,36700
+Scunthorpe,England,2012,70.2,5.8,16700,23700
+Scunthorpe,England,2013,71.8,6.0,17000,23700
+Scunthorpe,England,2014,72.1,6.0,17900,24800
+Scunthorpe,England,2015,66.7,6.3,16600,24800
+Scunthorpe,England,2016,67.5,6.3,18200,26900
+Scunthorpe,England,2017,69.8,6.1,17900,25700
+Scunthorpe,England,2018,69.9,6.2,18700,26700
+Scunthorpe,England,2019,70.9,6.8,16400,23200
+Scunthorpe,England,2020,71.9,8.3,16200,22600
+Scunthorpe,England,2021,64.6,10.3,13200,20400
+Scunthorpe,England,2022,69.3,10.8,13300,19300
+Scunthorpe,England,2023,65.4,11.1,15200,23300
+Scunthorpe,England,2024,72.5,8.8,19800,27300
+Sheffield,England,2012,67.5,4.0,115800,171600
+Sheffield,England,2013,72.7,4.0,120900,166300
+Sheffield,England,2014,73.7,4.0,126100,171200
+Sheffield,England,2015,69.8,4.3,116500,166900
+Sheffield,England,2016,67.7,4.3,117500,173600
+Sheffield,England,2017,71.9,4.3,126100,175500
+Sheffield,England,2018,72.6,4.5,129500,178500
+Sheffield,England,2019,72.6,4.4,129000,177700
+Sheffield,England,2020,68.5,4.9,125000,182400
+Sheffield,England,2021,75.2,4.4,137500,183000
+Sheffield,England,2022,72.1,4.8,131200,181800
+Sheffield,England,2023,74.6,5.5,133000,178400
+Sheffield,England,2024,70.2,5.4,130500,186100
+Shrewsbury,England,2012,76.6,8.3,19400,25300
+Shrewsbury,England,2013,76.3,8.7,16400,21400
+Shrewsbury,England,2014,75.8,8.0,17700,23300
+Shrewsbury,England,2015,80.8,7.0,20200,24900
+Shrewsbury,England,2016,76.0,8.6,16500,21700
+Shrewsbury,England,2017,81.7,7.6,18000,22100
+Shrewsbury,England,2018,84.2,6.9,18700,22300
+Shrewsbury,England,2019,75.6,8.1,16800,22300
+Shrewsbury,England,2020,83.3,8.6,19900,23900
+Shrewsbury,England,2021,80.5,8.8,18300,22700
+Shrewsbury,England,2022,85.6,9.5,18100,21200
+Shrewsbury,England,2023,90.7,7.6,18600,20500
+Shrewsbury,England,2024,83.1,9.6,16600,20000
+Slough,England,2012,68.6,4.0,35500,51800
+Slough,England,2013,68.7,4.0,33900,49300
+Slough,England,2014,69.4,3.8,34500,49700
+Slough,England,2015,68.5,3.9,33700,49200
+Slough,England,2016,67.3,4.1,33200,49300
+Slough,England,2017,72.1,3.8,35500,49300
+Slough,England,2018,72.3,4.0,36300,50200
+Slough,England,2019,73.2,4.2,36800,50300
+Slough,England,2020,67.7,5.7,35100,51800
+Slough,England,2021,70.0,5.9,38700,55300
+Slough,England,2022,70.0,7.0,34800,49600
+Slough,England,2023,81.6,7.6,40800,50000
+Slough,England,2024,64.9,6.7,34400,53000
+Solihull,England,2012,77.6,5.0,23900,30800
+Solihull,England,2013,74.8,5.2,23200,31000
+Solihull,England,2014,71.3,5.3,24700,34600
+Solihull,England,2015,72.2,5.4,24100,33400
+Solihull,England,2016,76.0,5.0,26000,34300
+Solihull,England,2017,78.4,5.0,26500,33800
+Solihull,England,2018,79.9,5.1,25600,32100
+Solihull,England,2019,78.2,5.5,23600,30200
+Solihull,England,2020,77.8,6.2,25300,32500
+Solihull,England,2021,75.6,6.3,22900,30300
+Solihull,England,2022,76.9,7.2,18900,24500
+Solihull,England,2023,78.2,7.6,23600,30200
+Solihull,England,2024,76.8,7.4,23000,29900
+South Shields,England,2012,67.9,5.1,16700,24500
+South Shields,England,2013,68.4,5.1,16400,24000
+South Shields,England,2014,69.9,5.0,17300,24700
+South Shields,England,2015,71.1,5.5,16800,23600
+South Shields,England,2016,71.3,5.5,17400,24400
+South Shields,England,2017,71.6,5.6,16700,23300
+South Shields,England,2018,72.2,5.9,16000,22100
+South Shields,England,2019,68.9,6.4,14500,21100
+South Shields,England,2020,60.6,7.5,14200,23400
+South Shields,England,2021,72.4,7.7,15500,21400
+South Shields,England,2022,65.4,8.4,16200,24800
+South Shields,England,2023,60.8,8.6,13800,22800
+South Shields,England,2024,64.0,8.5,13300,20800
+Southampton,England,2012,71.3,3.8,61600,86500
+Southampton,England,2013,72.6,3.7,61200,84200
+Southampton,England,2014,74.1,3.9,60800,82000
+Southampton,England,2015,79.1,3.7,66600,84200
+Southampton,England,2016,73.9,3.8,62800,85000
+Southampton,England,2017,73.2,3.6,62800,85800
+Southampton,England,2018,76.6,3.6,67800,88500
+Southampton,England,2019,75.6,3.8,67000,88500
+Southampton,England,2020,78.8,4.5,69100,87700
+Southampton,England,2021,79.8,4.7,67400,84500
+Southampton,England,2022,75.5,5.3,66900,88700
+Southampton,England,2023,74.6,5.9,64800,87000
+Southampton,England,2024,74.8,5.9,63700,85100
+Southend-on-Sea,England,2012,68.0,4.1,37400,54900
+Southend-on-Sea,England,2013,68.3,4.1,37800,55300
+Southend-on-Sea,England,2014,70.8,4.4,39200,55400
+Southend-on-Sea,England,2015,74.7,4.4,42200,56500
+Southend-on-Sea,England,2016,73.0,4.1,42000,57600
+Southend-on-Sea,England,2017,73.5,4.0,41900,57000
+Southend-on-Sea,England,2018,78.8,3.5,43700,55500
+Southend-on-Sea,England,2019,75.4,3.6,43000,57100
+Southend-on-Sea,England,2020,78.7,4.2,43400,55200
+Southend-on-Sea,England,2021,78.2,4.3,43400,55600
+Southend-on-Sea,England,2022,72.5,5.5,41400,57100
+Southend-on-Sea,England,2023,71.9,6.1,40700,56600
+Southend-on-Sea,England,2024,79.2,5.1,46900,59200
+Southport,England,2012,71.6,7.4,17800,24900
+Southport,England,2013,74.3,7.0,20000,27000
+Southport,England,2014,70.1,6.9,22000,31500
+Southport,England,2015,79.7,6.4,21800,27300
+Southport,England,2016,78.9,6.4,21700,27500
+Southport,England,2017,70.3,7.3,18700,26600
+Southport,England,2018,82.4,6.1,22100,26800
+Southport,England,2019,75.9,6.6,23800,31400
+Southport,England,2020,72.1,8.2,17800,24700
+Southport,England,2021,71.8,9.1,16700,23300
+Southport,England,2022,72.9,10.4,19900,27200
+Southport,England,2023,84.7,9.8,20300,23900
+Southport,England,2024,78.6,8.8,25500,32400
+St Albans,England,2012,76.6,9.3,21800,28500
+St Albans,England,2013,78.9,9.8,20300,25800
+St Albans,England,2014,76.7,10.4,19800,25800
+St Albans,England,2015,78.0,11.4,18200,23300
+St Albans,England,2016,65.3,12.0,17800,27300
+St Albans,England,2017,70.4,11.9,18500,26200
+St Albans,England,2018,67.6,13.5,16100,23900
+St Albans,England,2019,78.9,14.4,18100,22900
+St Albans,England,2020,79.9,10.3,21400,26800
+St Albans,England,2021,80.6,11.0,19800,24600
+St Albans,England,2022,88.0,8.4,24000,27200
+St Albans,England,2023,87.2,11.9,19700,22500
+St Albans,England,2024,70.5,13.8,20700,29300
+St Helens,England,2012,69.1,5.2,22400,32500
+St Helens,England,2013,68.0,5.2,21700,31900
+St Helens,England,2014,70.0,5.1,22700,32400
+St Helens,England,2015,67.8,5.5,21300,31500
+St Helens,England,2016,69.0,5.8,22100,31900
+St Helens,England,2017,66.0,5.8,21500,32600
+St Helens,England,2018,68.5,5.6,23100,33800
+St Helens,England,2019,71.9,5.9,23600,32900
+St Helens,England,2020,71.7,6.8,23800,33100
+St Helens,England,2021,76.1,7.2,23600,31100
+St Helens,England,2022,66.3,9.2,22100,33300
+St Helens,England,2023,70.4,10.0,21200,30100
+St Helens,England,2024,69.6,11.3,20600,29600
+Stevenage,England,2012,80.0,9.3,21900,27400
+Stevenage,England,2013,79.5,8.7,23600,29600
+Stevenage,England,2014,74.9,8.5,22500,30100
+Stevenage,England,2015,77.8,9.1,23900,30700
+Stevenage,England,2016,73.8,10.6,25600,34700
+Stevenage,England,2017,75.6,10.3,25600,33900
+Stevenage,England,2018,83.8,8.5,25700,30700
+Stevenage,England,2019,84.4,8.6,24700,29200
+Stevenage,England,2020,84.1,9.9,25000,29700
+Stevenage,England,2021,65.0,13.4,18500,28400
+Stevenage,England,2022,78.5,12.9,24800,31600
+Stevenage,England,2023,81.1,15.4,27000,33300
+Stevenage,England,2024,82.3,13.6,21600,26200
+Stockport,England,2012,76.6,5.9,26600,34800
+Stockport,England,2013,74.8,5.7,26400,35300
+Stockport,England,2014,75.9,5.5,26000,34200
+Stockport,England,2015,77.8,5.7,25200,32400
+Stockport,England,2016,76.8,6.1,24600,32100
+Stockport,England,2017,77.8,6.0,24700,31800
+Stockport,England,2018,83.7,5.8,28600,34100
+Stockport,England,2019,78.9,6.8,27700,35100
+Stockport,England,2020,75.4,8.7,26200,34700
+Stockport,England,2021,72.0,8.1,27200,37700
+Stockport,England,2022,78.6,8.9,27100,34500
+Stockport,England,2023,71.9,10.9,25100,34800
+Stockport,England,2024,72.5,10.2,24700,34000
+Stockton-on-Tees,England,2012,70.3,6.0,18200,25900
+Stockton-on-Tees,England,2013,68.1,6.5,17600,25800
+Stockton-on-Tees,England,2014,74.2,6.1,18800,25400
+Stockton-on-Tees,England,2015,73.1,6.7,18800,25700
+Stockton-on-Tees,England,2016,66.1,7.1,18100,27500
+Stockton-on-Tees,England,2017,67.9,6.8,17400,25600
+Stockton-on-Tees,England,2018,67.8,6.7,17400,25600
+Stockton-on-Tees,England,2019,67.0,7.2,16400,24500
+Stockton-on-Tees,England,2020,63.1,8.7,14200,22600
+Stockton-on-Tees,England,2021,71.8,7.5,19000,26400
+Stockton-on-Tees,England,2022,71.6,9.4,16400,22900
+Stockton-on-Tees,England,2023,68.5,12.0,18900,27500
+Stockton-on-Tees,England,2024,64.0,10.5,16300,25500
+Stoke-on-Trent,England,2012,63.8,4.4,52400,82100
+Stoke-on-Trent,England,2013,67.1,4.5,57100,85100
+Stoke-on-Trent,England,2014,67.6,4.7,55400,81900
+Stoke-on-Trent,England,2015,69.0,4.4,57100,82800
+Stoke-on-Trent,England,2016,69.6,4.0,58100,83500
+Stoke-on-Trent,England,2017,70.2,4.2,58700,83500
+Stoke-on-Trent,England,2018,71.9,3.8,62900,87500
+Stoke-on-Trent,England,2019,73.8,4.0,61400,83100
+Stoke-on-Trent,England,2020,71.8,4.8,60200,83800
+Stoke-on-Trent,England,2021,75.8,5.0,61700,81400
+Stoke-on-Trent,England,2022,72.6,5.6,63100,87000
+Stoke-on-Trent,England,2023,71.1,7.0,60200,84700
+Stoke-on-Trent,England,2024,72.3,7.1,60600,83800
+Sunderland,England,2012,65.9,4.8,37800,57300
+Sunderland,England,2013,68.9,5.0,36200,52500
+Sunderland,England,2014,66.0,5.3,33200,50300
+Sunderland,England,2015,62.8,5.3,35500,56500
+Sunderland,England,2016,67.6,5.6,37100,54800
+Sunderland,England,2017,70.3,4.7,41800,59500
+Sunderland,England,2018,67.5,4.8,39800,59000
+Sunderland,England,2019,70.3,5.2,38200,54400
+Sunderland,England,2020,70.3,5.8,38600,54900
+Sunderland,England,2021,65.8,6.7,35200,53400
+Sunderland,England,2022,69.6,7.3,35600,51100
+Sunderland,England,2023,74.5,7.6,32500,43700
+Sunderland,England,2024,77.1,6.4,40100,51900
+Sutton Coldfield,England,2012,67.9,9.9,18400,27100
+Sutton Coldfield,England,2013,76.9,8.4,28600,37100
+Sutton Coldfield,England,2014,71.2,9.6,21300,29900
+Sutton Coldfield,England,2015,65.4,10.6,19700,30100
+Sutton Coldfield,England,2016,76.9,8.7,26300,34100
+Sutton Coldfield,England,2017,74.1,8.1,31700,42800
+Sutton Coldfield,England,2018,71.5,8.4,29300,41000
+Sutton Coldfield,England,2019,82.3,7.1,35000,42500
+Sutton Coldfield,England,2020,89.0,7.3,29800,33500
+Sutton Coldfield,England,2021,81.1,7.9,27900,34400
+Sutton Coldfield,England,2022,81.2,8.7,29600,36400
+Sutton Coldfield,England,2023,82.1,11.3,24900,30300
+Sutton Coldfield,England,2024,86.6,8.0,30400,35200
+Swansea,Wales,2012,64.9,4.5,37500,57800
+Swansea,Wales,2013,68.8,4.3,39600,57600
+Swansea,Wales,2014,68.9,4.5,40000,58000
+Swansea,Wales,2015,69.4,4.7,39000,56200
+Swansea,Wales,2016,70.3,4.6,40600,57800
+Swansea,Wales,2017,66.3,4.7,37000,55800
+Swansea,Wales,2018,63.0,4.9,34100,54200
+Swansea,Wales,2019,65.7,5.0,34600,52700
+Swansea,Wales,2020,76.2,5.7,39100,51300
+Swansea,Wales,2021,73.5,5.3,41900,57000
+Swansea,Wales,2022,77.6,5.4,42200,54500
+Swansea,Wales,2023,73.8,6.8,40300,54600
+Swansea,Wales,2024,68.6,7.0,39700,57900
+Swindon,England,2012,74.2,4.3,44300,59700
+Swindon,England,2013,76.4,4.3,43700,57200
+Swindon,England,2014,75.6,3.8,47100,62300
+Swindon,England,2015,71.8,4.1,43300,60300
+Swindon,England,2016,76.4,4.1,46300,60600
+Swindon,England,2017,80.6,3.6,49400,61200
+Swindon,England,2018,79.4,3.9,46800,58900
+Swindon,England,2019,79.4,3.9,46100,58100
+Swindon,England,2020,76.8,4.8,45400,59100
+Swindon,England,2021,74.0,5.2,43800,59200
+Swindon,England,2022,71.4,6.2,39600,55500
+Swindon,England,2023,82.0,6.1,45200,55100
+Swindon,England,2024,83.4,5.5,49300,59100
+Telford,England,2012,66.9,4.5,30100,45000
+Telford,England,2013,69.5,4.2,31800,45700
+Telford,England,2014,72.5,4.2,33400,46000
+Telford,England,2015,72.8,4.4,32800,45000
+Telford,England,2016,76.4,4.5,34100,44600
+Telford,England,2017,74.5,4.7,33900,45500
+Telford,England,2018,75.0,4.4,33700,44900
+Telford,England,2019,74.4,4.4,34800,46800
+Telford,England,2020,70.5,5.7,32300,45800
+Telford,England,2021,71.2,6.3,32300,45300
+Telford,England,2022,75.9,6.9,35800,47100
+Telford,England,2023,69.4,8.1,32300,46600
+Telford,England,2024,72.4,7.4,34200,47200
+Wakefield,England,2012,75.9,6.1,26400,34700
+Wakefield,England,2013,71.8,6.3,24700,34400
+Wakefield,England,2014,66.8,6.9,22100,33000
+Wakefield,England,2015,66.4,7.1,22600,34100
+Wakefield,England,2016,72.7,6.9,24200,33300
+Wakefield,England,2017,71.8,7.1,23800,33100
+Wakefield,England,2018,70.4,7.1,25600,36300
+Wakefield,England,2019,68.7,7.5,23500,34200
+Wakefield,England,2020,78.2,7.4,26800,34300
+Wakefield,England,2021,72.8,9.2,18300,25100
+Wakefield,England,2022,67.8,9.3,22700,33400
+Wakefield,England,2023,72.9,12.3,20500,28100
+Wakefield,England,2024,76.3,10.8,25100,32800
+Walsall,England,2012,57.1,9.3,10400,18200
+Walsall,England,2013,55.4,8.7,11700,21100
+Walsall,England,2014,63.1,9.2,11800,18700
+Walsall,England,2015,53.4,8.6,11300,21100
+Walsall,England,2016,52.9,9.5,11100,20900
+Walsall,England,2017,63.0,9.8,11500,18300
+Walsall,England,2018,58.3,10.5,9900,16900
+Walsall,England,2019,61.9,9.9,11200,18100
+Walsall,England,2020,70.9,11.9,11900,16800
+Walsall,England,2021,44.2,15.0,9600,21700
+Walsall,England,2022,73.0,15.6,11200,15300
+Walsall,England,2023,68.5,19.4,14400,21000
+Walsall,England,2024,62.7,17.9,13500,21600
+Warrington,England,2012,72.6,4.5,40000,55100
+Warrington,England,2013,78.1,4.0,41400,53100
+Warrington,England,2014,75.1,4.3,40800,54400
+Warrington,England,2015,76.7,4.2,42600,55500
+Warrington,England,2016,74.9,4.6,42500,56700
+Warrington,England,2017,77.5,4.4,41000,53000
+Warrington,England,2018,75.0,4.6,39900,53200
+Warrington,England,2019,77.8,4.6,41600,53400
+Warrington,England,2020,78.8,4.9,41400,52600
+Warrington,England,2021,79.2,5.6,42300,53400
+Warrington,England,2022,78.1,6.5,38900,49900
+Warrington,England,2023,81.3,8.1,40500,49800
+Warrington,England,2024,66.8,9.0,35900,53700
+Watford,England,2012,83.5,6.9,37600,45100
+Watford,England,2013,79.7,7.4,37900,47600
+Watford,England,2014,81.2,7.4,37600,46300
+Watford,England,2015,84.0,7.7,39400,46900
+Watford,England,2016,76.2,8.9,37200,48700
+Watford,England,2017,76.2,10.4,31000,40700
+Watford,England,2018,71.8,10.9,30800,42900
+Watford,England,2019,75.5,10.6,33600,44500
+Watford,England,2020,70.2,9.7,36700,52300
+Watford,England,2021,76.8,7.8,39500,51400
+Watford,England,2022,66.7,10.3,29900,44800
+Watford,England,2023,74.3,12.1,39700,53500
+Watford,England,2024,85.8,9.8,44600,52000
+West Bromwich,England,2012,68.4,6.8,17900,26100
+West Bromwich,England,2013,63.8,8.2,14900,23400
+West Bromwich,England,2014,63.0,8.3,13800,21900
+West Bromwich,England,2015,63.2,8.8,13900,22000
+West Bromwich,England,2016,56.2,9.5,12300,21800
+West Bromwich,England,2017,55.1,10.2,9800,17800
+West Bromwich,England,2018,63.1,8.8,14600,23200
+West Bromwich,England,2019,58.7,9.0,15000,25500
+West Bromwich,England,2020,60.1,12.5,13300,22100
+West Bromwich,England,2021,69.6,13.6,19200,27500
+West Bromwich,England,2022,56.1,16.7,12000,21400
+West Bromwich,England,2023,65.3,13.2,21700,33200
+West Bromwich,England,2024,75.0,14.5,16000,21300
+Weston-Super-Mare,England,2012,68.0,6.7,18500,27200
+Weston-Super-Mare,England,2013,74.4,6.7,19000,25600
+Weston-Super-Mare,England,2014,72.1,7.3,15700,21800
+Weston-Super-Mare,England,2015,75.3,7.3,16400,21800
+Weston-Super-Mare,England,2016,76.9,7.3,15800,20500
+Weston-Super-Mare,England,2017,80.7,6.3,19300,24000
+Weston-Super-Mare,England,2018,73.5,6.6,20000,27200
+Weston-Super-Mare,England,2019,75.3,6.3,19800,26300
+Weston-Super-Mare,England,2020,83.3,6.3,20700,24800
+Weston-Super-Mare,England,2021,78.3,7.3,21500,27400
+Weston-Super-Mare,England,2022,86.2,6.5,21500,25000
+Weston-Super-Mare,England,2023,82.4,8.1,20900,25300
+Weston-Super-Mare,England,2024,79.2,7.3,22300,28200
+Wigan,England,2012,66.6,7.7,18600,27900
+Wigan,England,2013,62.7,8.5,15300,24400
+Wigan,England,2014,81.6,6.8,21700,26600
+Wigan,England,2015,74.8,7.8,18800,25100
+Wigan,England,2016,76.3,8.0,17800,23300
+Wigan,England,2017,70.4,8.7,17700,25200
+Wigan,England,2018,72.5,7.9,21700,29900
+Wigan,England,2019,76.3,8.1,19900,26000
+Wigan,England,2020,80.1,9.1,21700,27100
+Wigan,England,2021,74.9,10.3,19500,26000
+Wigan,England,2022,80.0,9.6,25000,31200
+Wigan,England,2023,74.3,14.5,20400,27500
+Wigan,England,2024,84.2,10.1,27500,32700
+Woking,England,2012,78.4,9.2,25400,32400
+Woking,England,2013,76.4,10.2,24100,31600
+Woking,England,2014,78.2,8.4,27600,35300
+Woking,England,2015,73.7,9.8,23300,31600
+Woking,England,2016,77.0,9.8,22800,29600
+Woking,England,2017,80.8,9.2,23500,29100
+Woking,England,2018,84.0,10.1,26500,31600
+Woking,England,2019,89.3,8.9,26700,29900
+Woking,England,2020,84.2,9.9,27300,32400
+Woking,England,2021,79.3,9.2,28600,36100
+Woking,England,2022,87.3,8.9,28100,32100
+Woking,England,2023,92.0,8.2,27600,30000
+Woking,England,2024,91.1,7.4,28900,31700
+Wolverhampton,England,2012,69.5,3.9,53100,76400
+Wolverhampton,England,2013,67.3,3.9,51000,75800
+Wolverhampton,England,2014,64.8,4.1,48300,74500
+Wolverhampton,England,2015,67.5,4.3,49900,73900
+Wolverhampton,England,2016,64.5,4.4,48500,75100
+Wolverhampton,England,2017,67.5,4.2,50200,74500
+Wolverhampton,England,2018,65.4,4.4,48900,74700
+Wolverhampton,England,2019,67.8,4.4,53000,78100
+Wolverhampton,England,2020,71.9,5.0,58100,80800
+Wolverhampton,England,2021,72.2,6.0,55700,77200
+Wolverhampton,England,2022,67.9,7.0,55900,82400
+Wolverhampton,England,2023,71.9,8.1,56600,78800
+Wolverhampton,England,2024,64.2,9.4,50200,78200
+Worcester,England,2012,66.1,10.9,22200,33600
+Worcester,England,2013,73.0,9.5,25000,34200
+Worcester,England,2014,77.9,9.0,25900,33300
+Worcester,England,2015,80.6,8.2,26800,33200
+Worcester,England,2016,71.9,9.3,24000,33300
+Worcester,England,2017,77.4,8.1,25700,33200
+Worcester,England,2018,80.9,7.9,26600,32900
+Worcester,England,2019,78.3,8.3,26100,33300
+Worcester,England,2020,67.2,11.0,21700,32300
+Worcester,England,2021,80.5,9.0,27500,34200
+Worcester,England,2022,76.8,11.5,28000,36500
+Worcester,England,2023,76.7,12.6,27500,35800
+Worcester,England,2024,80.3,13.4,27700,34600
+Worthing,England,2012,69.6,10.0,25700,36900
+Worthing,England,2013,68.0,9.7,24600,36200
+Worthing,England,2014,70.4,9.4,24300,34500
+Worthing,England,2015,76.0,9.0,25700,33800
+Worthing,England,2016,83.1,8.5,27500,33000
+Worthing,England,2017,84.9,8.3,28300,33400
+Worthing,England,2018,85.4,8.0,31300,36600
+Worthing,England,2019,81.8,9.1,26800,32700
+Worthing,England,2020,84.5,9.4,28000,33100
+Worthing,England,2021,80.4,11.0,25700,32000
+Worthing,England,2022,77.7,12.2,26900,34500
+Worthing,England,2023,93.7,7.8,33800,36100
+Worthing,England,2024,81.3,11.7,30700,37800
+York,England,2012,78.3,4.1,41000,52300
+York,England,2013,73.9,3.9,40500,54800
+York,England,2014,72.9,3.9,40600,55700
+York,England,2015,76.4,3.6,43500,56900
+York,England,2016,77.9,3.9,42000,54000
+York,England,2017,74.4,4.2,40000,53700
+York,England,2018,81.2,4.1,41900,51500
+York,England,2019,77.2,4.6,39700,51400
+York,England,2020,73.9,5.4,39700,53700
+York,England,2021,78.1,5.2,43900,56200
+York,England,2022,85.4,4.6,45600,53400
+York,England,2023,79.1,5.7,44300,56000
+York,England,2024,79.0,6.4,41000,52000
